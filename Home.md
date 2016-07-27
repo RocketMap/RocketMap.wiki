@@ -3,9 +3,9 @@
 Pokemon Go Map is aiming to bring a live visualization map of nearby Pokémon, Pokéstops and gyms in a form of a web-app as well as native phone applications.
 
 Video Setup: 
-[Video Walkthrough](https://www.youtube.com/watch?v=RJKAulPCkRI)  
-[German Amazon EC2 Tutorial](https://www.youtube.com/watch?v=FxcVGrszl3I)  
-[Quick and Simple DigitalOcean Installer](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/DigitalOcean-Deployment)
+* [Video Walkthrough](https://www.youtube.com/watch?v=RJKAulPCkRI)  
+* [German Amazon EC2 Tutorial](https://www.youtube.com/watch?v=FxcVGrszl3I)  
+* [Quick and Simple DigitalOcean Installer](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/DigitalOcean-Deployment)
 
 # Basic Installation
 
@@ -56,14 +56,25 @@ Result:
 
 ```
 $ python ./runserver.py --help
-usage: runserver.py [-h] [-se] [-a AUTH_SERVICE] [-u USERNAME] [-p PASSWORD]
-                    [-l LOCATION] [-st STEP_LIMIT] [-sd SCAN_DELAY] [-dc]
-                    [-H HOST] [-P PORT] [-L LOCALE] [-c] [-d] [-m] [-ns]
-                    [-k GMAPS_KEY] [-C] [-D DB] [-t NUM_THREADS]
+usage: runserver.py [-h] [-a AUTH_SERVICE] [-u USERNAME] [-p PASSWORD]
+                    [-l LOCATION] [-st STEP_LIMIT] [-sd SCAN_DELAY]
+                    [-td THREAD_DELAY] [-ld LOGIN_DELAY] [-dc] [-H HOST]
+                    [-P PORT] [-L LOCALE] [-c] [-d] [-m] [-ns] [-os] [-fl] -k
+                    GMAPS_KEY [-C] [-D DB] [-t NUM_THREADS] [-np] [-ng] [-nk]
+                    [--db-type DB_TYPE] [--db-name DB_NAME]
+                    [--db-user DB_USER] [--db-pass DB_PASS]
+                    [--db-host DB_HOST] [-wh [WEBHOOKS [WEBHOOKS ...]]]
+
+Args that start with '--' (eg. -a) can also be set in a config file
+(/usr/src/app/pogom/../config/config.ini or ). The recognized syntax for
+setting (key, value) pairs is based on the INI and YAML formats (e.g.
+key=value or foo=TRUE). For full documentation of the differences from the
+standards please refer to the ConfigArgParse documentation. If an arg is
+specified in more than one place, then commandline values override config file
+values which override defaults.
 
 optional arguments:
   -h, --help            show this help message and exit
-  -se, --settings
   -a AUTH_SERVICE, --auth-service AUTH_SERVICE
                         Auth Service
   -u USERNAME, --username USERNAME
@@ -75,13 +86,17 @@ optional arguments:
   -st STEP_LIMIT, --step-limit STEP_LIMIT
                         Steps
   -sd SCAN_DELAY, --scan-delay SCAN_DELAY
-                        Time delay before beginning new scan
+                        Time delay between requests in scan threads
+  -td THREAD_DELAY, --thread-delay THREAD_DELAY
+                        Time delay between each scan thread loop
+  -ld LOGIN_DELAY, --login-delay LOGIN_DELAY
+                        Time delay between each login attempt
   -dc, --display-in-console
                         Display Found Pokemon in Console
   -H HOST, --host HOST  Set web server listening host
   -P PORT, --port PORT  Set web server listening port
   -L LOCALE, --locale LOCALE
-                        Locale for Pokemon names: default en, checklocale
+                        Locale for Pokemon names: default en, check locale
                         folder for more options
   -c, --china           Coordinates transformer for China
   -d, --debug           Debug Mode
@@ -89,12 +104,29 @@ optional arguments:
                         background thread.
   -ns, --no-server      No-Server Mode. Starts the searcher but not the
                         Webserver.
-  -k GMAPS_KEY, --google-maps-key GMAPS_KEY
+  -os, --only-server    Server-Only Mode. Starts only the Webserver without
+                        the searcher.
+  -fl, --fixed-location
+                        Hides the search bar for use in shared maps.
+  -k GMAPS_KEY, --gmaps-key GMAPS_KEY
                         Google Maps Javascript API Key
   -C, --cors            Enable CORS on web server
   -D DB, --db DB        Database filename
-  -t NUM_THREADS, --threads NUM_THREADS
+  -t NUM_THREADS, --num-threads NUM_THREADS
                         Number of search threads
+  -np, --no-pokemon     Disables Pokemon from the map (including parsing them
+                        into local db)
+  -ng, --no-gyms        Disables Gyms from the map (including parsing them
+                        into local db)
+  -nk, --no-pokestops   Disables PokeStops from the map (including parsing
+                        them into local db)
+  --db-type DB_TYPE     Type of database to be used (default: sqlite)
+  --db-name DB_NAME     Name of the database to be used
+  --db-user DB_USER     Username for the database
+  --db-pass DB_PASS     Password for the database
+  --db-host DB_HOST     IP or hostname for the database
+  -wh [WEBHOOKS [WEBHOOKS ...]], --webhook [WEBHOOKS [WEBHOOKS ...]]
+                        Define URL(s) to POST webhook information to
 ```
 (Test on OS X El Capitan)
 
