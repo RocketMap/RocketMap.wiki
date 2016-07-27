@@ -36,7 +36,7 @@ yum install python python-pip nodejs npm python-devel
 
 ### OS X
 
-OS X comes with some outdated Python packages.
+OS X comes with some outdated Python packages. (These instructions tested on OS X El Capitan)
 
 You will need to install `pip`, then upgrade a few python packages. 
 
@@ -52,7 +52,17 @@ sudo -H pip install -r requirements.txt
 
 To install node and npm, download and install the installer from https://nodejs.org/en/download/.
 
-Result:
+### Windows
+
+Download Python [here](https://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi) and install. Then download [pip](https://bootstrap.pypa.io/get-pip.py) (right click that link and choose "Save Link As"), and double click the file you downloaded, assuming you installed Python correctly.
+
+Download NodeJS [here](https://nodejs.org/en/download/) and install.
+
+There is a one-click setup for Windows. After you've installed Python, go into the `Easy Setup` folder and run `setup.bat`. This should install `pip` and the dependencies for you, and put your Google API key into the right place.
+
+## Installation Complete
+
+Once installed, opening a terminal (cmd.exe prompt) and typing in `python ./runserver.py --help` should net you this output:
 
 ```
 $ python ./runserver.py --help
@@ -128,15 +138,6 @@ optional arguments:
   -wh [WEBHOOKS [WEBHOOKS ...]], --webhook [WEBHOOKS [WEBHOOKS ...]]
                         Define URL(s) to POST webhook information to
 ```
-(Test on OS X El Capitan)
-
-### Windows
-
-Download Python [here](https://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi) and install. Then download [pip](https://bootstrap.pypa.io/get-pip.py) (right click that link and choose "Save Link As"), and double click the file you downloaded, assuming you installed Python correctly.
-
-Download NodeJS [here](https://nodejs.org/en/download/) and install.
-
-There is a one-click setup for Windows. After you've installed Python, go into the `Easy Setup` folder and run `setup.bat`. This should install `pip` and the dependencies for you, and put your Google API key into the right place.
 
 ## Credentials and Downloading
 
