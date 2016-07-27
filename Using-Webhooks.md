@@ -1,0 +1,37 @@
+As of [#2019](https://github.com/AHAAAAAAA/PokemonGo-Map/pull/2019), webhooks have been implemented into PokemonGo-Map. Using these webhooks are simple, and opens up a new realm of possibilities for over almost anything related to PokemonGo-Map.
+
+## How Do PokemonGo-Map Webhooks Work?
+
+Every time an event occurs (e.g. a Pokemon spawns) a POST request will be sent to a provided URL containing information about that event. A developer may create a listener in whatever language they feel most comfortable in (it just has to handle incoming connections, after all) and do certain things when information from the webhook is received. For example, a developer would be able to wait for a Dragonite to spawn, then play a loud alarm throughout the house and flash the lights in order to get their attention. All of this could be done without even the slightest touch to the internal PokemonGo-Map code, so there's no risk to break anything.
+
+## Types of Webhook
+
+At the moment, only Pokemon Spawn webhooks are available. More webhooks should be on the way! If you're a developer, feel free to contribute by creating some more webhooks.
+
+| Name | Notes |
+|---|---|
+| `pokemon` | Emitted every time a Pokemon spawns.  |
+| `pokestop_lured` | *(planned)* Emitted every time a Pokestop is lured. |
+| `gym_defeated` | *(planned)* Emitted every time a Gym is defeated (prestige changes) |
+| `gym_conquered` | *(planned)* Emitted every time the owner of a Gym is changed |
+
+## Webhook Data
+
+The POST request made by PokemonGo-Map will contain the following data for each webhook type:
+
+### `pokemon`
+
+```json
+{
+    "type": "pokemon",
+    "message": {
+        "encounter_id": {{encounter id}},
+        "spawnpoint_id": {{spawnpoint id}},
+        "pokemon_id": {{pokemon id}},
+        "latitude": {{spawn latitude}},
+        "longitude": {{spawn longitude}},
+        "disappear_time": {{disappear timestamp}}
+    }
+}
+```
+        
