@@ -28,7 +28,7 @@
 
 **Unsupported**
 
-[nginx Reverse Proxy](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Running-Behind-a-nginx-Reverse-Proxy-on-Linux-with-Let's-Encrypt-SSL-Cert)
+[nginx Reverse Proxy](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/nginx-Reverse-Proxy)
 
 **Troubleshooting**
 
