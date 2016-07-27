@@ -4,13 +4,15 @@ As of [#2019](https://github.com/AHAAAAAAA/PokemonGo-Map/pull/2019), webhooks ha
 
 Every time an event occurs (e.g. a Pokemon spawns) a POST request will be sent to a provided URL containing information about that event. A developer may create a listener in whatever language they feel most comfortable in (it just has to handle incoming connections, after all) and do certain things when information from the webhook is received. For example, a developer would be able to wait for a Dragonite to spawn, then play a loud alarm throughout the house and flash the lights in order to get their attention. All of this could be done without even the slightest touch to the internal PokemonGo-Map code, so there's no risk to break anything.
 
-## Types of Webhook
+## Types of Webhooks
 
 At the moment, only Pokemon Spawn webhooks are available. More webhooks should be on the way! If you're a developer, feel free to contribute by creating some more webhooks.
 
 | Name | Notes |
 |---|---|
 | `pokemon` | Emitted every time a Pokemon spawns.  |
+| `gym` | *(planned)* Emitted when finding a gym. |
+| `pokestop` | *(planned)* Emitted when finding a pokestop. |
 | `pokestop_lured` | *(planned)* Emitted every time a Pokestop is lured. |
 | `gym_defeated` | *(planned)* Emitted every time a Gym is defeated (prestige changes) |
 | `gym_conquered` | *(planned)* Emitted every time the owner of a Gym is changed |
