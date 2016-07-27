@@ -14,7 +14,7 @@ git clone https://github.com/AHAAAAAAA/PokemonGo-Map.git
 
 ### Build the Image
 
-The build instructions are located in the `Dockerfile`.  It will build the image same way on my machine as it builds on yours.  We KNOW it will work.  This command creates a docker image called `pogomap`.  [Doesn't work Atm for Docker win 7]
+The build instructions are located in the `Dockerfile`.  It will build the image same way on my machine as it builds on yours.  We KNOW it will work.  This command creates a docker image called `pogomap`.
 
 ```
 docker build -t pogomap .
