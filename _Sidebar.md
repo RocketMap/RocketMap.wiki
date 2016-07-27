@@ -16,7 +16,7 @@
 
 **Tutorials**
 
-[Google Maps API](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API:-a-brief-guide-to-your-own-key)
+[Google Maps API Key](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API-Key)
 
 [MySQL Database](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/How-to-start-using-a-MySQL-Server)
 
