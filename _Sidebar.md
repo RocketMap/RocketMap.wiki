@@ -6,25 +6,25 @@
 
 [FAQ](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/FAQ)
 
-**Requirements**
+**Installation**
 
 [Windows](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Windows-Installation-and-requirements)
 
 [Macintosh OSX](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Macintosh-Installation-and-requirements)
 
-**Deployment**
-
-[Heroku Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Heroku-Deployment)
-
-[DigitalOcean Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/DigitalOcean-Deployment)
-
-[Docker Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Docker-Deployment)
+[Docker (Multi-platform)](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Docker-Deployment)
 
 **Tutorials**
 
 [Google Maps API](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API:-a-brief-guide-to-your-own-key)
 
 [MySQL Database](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/How-to-start-using-a-MySQL-Server)
+
+**Cloud Deployment**
+
+[Heroku Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Heroku-Deployment)
+
+[DigitalOcean Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/DigitalOcean-Deployment)
 
 **Unsupported**
 
