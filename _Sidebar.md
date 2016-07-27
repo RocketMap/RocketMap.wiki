@@ -2,19 +2,23 @@
 
 [Home](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki)<br/>
 
+[Command-Line Arguments](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Command-Line-Arguments)
+
+[FAQ](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/FAQ)
+
+**Requirements**
+
 [Windows Installation and requirements](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Windows-Installation-and-requirements)
 
 [Macintosh Installation and requirements](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Macintosh-Installation-and-requirements)
+
+**Deployment**
 
 [Heroku Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Heroku-Deployment)
 
 [DigitalOcean Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/DigitalOcean-Deployment)
 
 [Docker Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Docker-Deployment)
-
-[Usage](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Usage)
-
-[FAQ](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/FAQ)
 
 [Google Maps API: a brief guide to your own key](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API:-a-brief-guide-to-your-own-key)
 
