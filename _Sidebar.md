@@ -10,7 +10,7 @@
 
 [DigitalOcean Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/DigitalOcean-Deployment)
 
-[Docker and PokemonGo-Map](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Running-PokemonGo-Map-With-Docker)
+[Docker Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Docker-Deployment)
 
 [Usage](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Usage)
 
