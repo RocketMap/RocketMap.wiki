@@ -36,4 +36,6 @@ The POST request made by PokemonGo-Map will contain the following data for each 
     }
 }
 ```
-        
+
+## Configuring Webhooks
+Add `-wh http://my-webhook/location` argument when starting Pokemon Go Map (runserver.py) to define the location of your webhook. You can add this argument multiple times with different webhook locations to define multiple webhooks.
