@@ -1,23 +1,24 @@
-**Wiki contents**<br/>
+**Wiki contents**
+
 [Home](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki)<br/>
 
-[Windows Installation and requirements](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Windows-Installation-and-requirements)<br/>
+[Windows Installation and requirements](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Windows-Installation-and-requirements)
 
-[Macintosh Installation and requirements](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Macintosh-Installation-and-requirements)<br/>
+[Macintosh Installation and requirements](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Macintosh-Installation-and-requirements)
 
+[Heroku Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Heroku-Deployment)
 
-[Heroku Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Heroku-Deployment)<br/>
+[DigitalOcean Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/DigitalOcean-Deployment)
 
-[DigitalOcean Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/DigitalOcean-Deployment)<br/>
+[Docker and PokemonGo-Map](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Running-PokemonGo-Map-With-Docker)
 
-[Usage](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Usage)<br/>
+[Usage](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Usage)
 
-[FAQ](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/FAQ)<br/>
+[FAQ](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/FAQ)
 
 [Google Maps API: a brief guide to your own key](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API:-a-brief-guide-to-your-own-key)
 
-[How to make your map available externally](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/How-to-make-your-map-available-externally)  
- 
+[How to make your map available externally](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/How-to-make-your-map-available-externally)
 
 [How to start using a MySQL Database](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/How-to-start-using-a-MySQL-Server)
 
