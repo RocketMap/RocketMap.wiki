@@ -20,12 +20,17 @@
 
 [Docker Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Docker-Deployment)
 
+**Tutorials** 
 [Google Maps API: a brief guide to your own key](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API:-a-brief-guide-to-your-own-key)
-
-[How to make your map available externally](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/How-to-make-your-map-available-externally)
 
 [How to start using a MySQL Database](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/How-to-start-using-a-MySQL-Server)
 
-[Environment Variables Fix](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Environment-Variables-fix)
+**Unsupported**
+
+[How to make your map available externally](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/How-to-make-your-map-available-externally)
 
 [Running Behind Nginx Reverse Proxy](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Running-Behind-a-nginx-Reverse-Proxy-on-Linux-with-Let's-Encrypt-SSL-Cert)
+
+**Troubleshooting**
+
+[Windows Environment Fix](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Environment-Variables-fix)
