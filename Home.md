@@ -1,3 +1,4 @@
+New-Wiki: #https://www.jonaharagon.com/PoGoMapWiki/#!index.md
 # Welcome to the Pokemon Go Map wiki
 
 Pokemon Go Map is aiming to bring a live visualization map of nearby Pokémon, Pokéstops and gyms in a form of a web-app as well as native phone applications.
