@@ -4,6 +4,8 @@
 
 [Command-Line Arguments](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Command-Line-Arguments)
 
+[Development](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Development)
+
 [FAQ](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/FAQ)
 
 **Installation**
