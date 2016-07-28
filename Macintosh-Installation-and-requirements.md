@@ -24,7 +24,7 @@ Version 2.7 is what we usually test against. You can use 3.x but no support will
 
 ### Step 2: Install Requirements
 
-1. `brew install git python python protobuf`
+1. `brew install git`
 
 ### Step 3: Clone PokemonGo-Map
 
@@ -40,9 +40,9 @@ Now we have all PokemonGo-Map files inside our Documents folder. Git clone autom
 
 ### Step 4: Get your own Google Maps API Key
 
-Go to [this page](https://console.developers.google.com/flows/enableapi?apiid=maps_backend,geocoding_backend,directions_backend,distance_matrix_backend,elevation_backend,places_backend&keyType=CLIENT_SIDE&reusekey=true) to get your own Google Maps API Key. If you do not get your own API Key, you'll very likely run into an error telling you that you reached the daily request limit. **Additionally, you do not need to just get the key but you need to ensure the Google Maps JavaScript API is enabled for your account.** This is done from the homepage of the Google developer tools. Just getting the key alone does not automatically enable the JavaScript API that is necessary for the application.
+Go to [this page](https://console.developers.google.com/flows/enableapi?apiid=maps_backend,geocoding_backend,directions_backend,distance_matrix_backend,elevation_backend,places_backend&keyType=CLIENT_SIDE&reusekey=true) to get your own Google Maps API Key. **Additionally, you do not need to just get the key but you need to ensure the Google Maps JavaScript API is enabled for your account.** This is done from the homepage of the Google developer tools. Just getting the key alone does not automatically enable the JavaScript API that is necessary for the application.
 
-If you got your own API Key, open the *credentials.json* file inside the *PokemonGo-Map/config* folder. You can edit that file with Mac's built in text editor. Now replace the API Key in line 6 with the one you got from that Google website.
+If you got your own API Key, open the *config.ini* file inside the *PokemonGo-Map/config* folder. You can edit that file with Mac's built in text editor. Now put the API key in the `gmaps-key:` line and remove the `#`.
 
 ### Step 6: Setup PokemonGo-Map
 
@@ -50,7 +50,7 @@ If you got your own API Key, open the *credentials.json* file inside the *Pokemo
 
 1. Navigate into PokemonGo-Map folder. `cd ~/Documents/PokemonGo-Map`
 
-2. Install specific python requirements `pip install --upgrade -r requirements.txt`
+2. Install specific python requirements `curl https://bootstrap.pypa.io/get-pip.py > get-pip.py && sudo python ./get-pip.py && sudo -H easy_install --upgrade six && sudo -H easy_install --upgrade setuptools && sudo -H pip install requirements.txt`
 
 ### Step 7: Start PokemonGo-Map
 
@@ -68,9 +68,6 @@ A full list of parameters you can use with the map and what they mean can be fou
 
 The final command should look like this (for master branch):
 `python runserver.py -a ptc -u johndoe -p ilovemama -l "400 Broad St, Seattle, WA 98109, USA" -st 5`
-
-If you are working in the develop branch, then use runserver.py instead of example.py
-
 
 Hit enter and view your map in all it's glory at http://127.0.0.1:5000/. Done!
 
