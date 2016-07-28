@@ -43,14 +43,14 @@ usage: runserver.py [-h] [-a AUTH_SERVICE] [-u USERNAME] [-p PASSWORD]
 `-st STEP_LIMIT` - Steps, the amount of 'steps' the scan will make.  
 `-sd SCAN_DELAY` - Time delay between requests in scan threads.  
 `-td THREAD_DELAY` - Time delay between each scan thread loop.  
-`-ld LOIGN_DELAY` - Time delay between each login attempt.  
+`-ld LOGIN_DELAY` - Time delay between each login attempt.  
 `-np` - Disables Pokemon from the map (including parsing them into local db).  
 `-ng` - Disables Gyms from the map (including parsing them into local db).  
 `-nk` - Disables PokeStops from the map (including parsing them into local db).  
 
 ### Other
 `-dc` - Display Found Pokemon in Console.  
-`-L LOCALE` - Locale for Pokemon names: default en, checklocale folder for more options.  
+`-L LOCALE` - Locale for Pokemon names: default en, check locale folder for more options.  
 `-d` - Debug Mode.  
 `-D DB`  - Change the name of the database file, default is `pogom.db`.  
 `-t` - Number of threads, default is set to 1.  
