@@ -7,24 +7,16 @@ Version 2.7 is what we usually test against. You can use 3.x but no support will
 
 #### Prerequisites for this guide
 - [ ] Mac OSX 10.9+
-- [ ] [Homebrew for Mac](http://brew.sh/)
 
 ---
 
 ### Step 1: Install Homebrew
 
-**Open up Terminal**
-
-1. Click on the rocket ship 
-
-2. In the search, type in `Terminal`
-
-3. Type `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-`
+**Nope**
 
 ### Step 2: Install Requirements
 
-1. `brew install git`
+There is no step 2.
 
 ### Step 3: Clone PokemonGo-Map
 
