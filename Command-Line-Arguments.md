@@ -1,3 +1,7 @@
+## Updated wiki page: https://www.jonaharagon.com/PoGoMapWiki/#!Usage.md
+
+Please go to the new wiki for the most up-to-date information :)
+
 General Usage: 
 
 ```
