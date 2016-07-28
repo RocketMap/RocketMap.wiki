@@ -28,6 +28,8 @@
 
 [DigitalOcean Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/DigitalOcean-Deployment)
 
+[Amazon ECS Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Running-on-Amazon-ECS)
+
 **Unsupported**
 
 [nginx Reverse Proxy](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/nginx-Reverse-Proxy)
