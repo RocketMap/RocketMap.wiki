@@ -46,9 +46,9 @@ Now we have all PokemonGo-Map files inside our Downloads folder.
 
 ### Step 4: Get your own Google Maps API Key
 
-Go to [this page](https://console.developers.google.com/flows/enableapi?apiid=maps_backend,geocoding_backend,directions_backend,distance_matrix_backend,elevation_backend,places_backend&keyType=CLIENT_SIDE&reusekey=true) to get your own Google Maps API Key. If you do not get your own API Key, you'll very likely run into an error telling you that you reached the daily request limit.
+Go to [this page](https://console.developers.google.com/flows/enableapi?apiid=maps_backend,geocoding_backend,directions_backend,distance_matrix_backend,elevation_backend,places_backend&keyType=CLIENT_SIDE&reusekey=true) to get your own Google Maps API Key. 
 
-If you got your own API Key, open the *config.ini* file inside the *PokemonGo-Map\config* folder. You can edit that file with Windows' built in text editor. Now put the key on the `gmaps-key:` line and remove the `#` from the start of that line.
+Open the *config.ini* file inside the *PokemonGo-Map\config* folder. You can edit that file with Windows' built in text editor. Now put the key on the `gmaps-key:` line and remove the `#` from the start of that line.
 
 ### Step 5: Fix Python Path
 
