@@ -22,6 +22,8 @@
 
 [MySQL Database](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/How-to-start-using-a-MySQL-Server)
 
+[Using Webhooks](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Using-Webhooks)
+
 **Cloud Deployment**
 
 [Heroku Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Heroku-Deployment)
