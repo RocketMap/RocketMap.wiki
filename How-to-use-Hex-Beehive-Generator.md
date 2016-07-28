@@ -1,3 +1,7 @@
+## Updated wiki Page: https://www.jonaharagon.com/PoGoMapWiki/#!beehive.md
+
+This wiki has been moved, go to the new link to stay up to date :)
+
 ## Setting up
 
 **Note:** This guide runs on Windows with Python and Git installed.
