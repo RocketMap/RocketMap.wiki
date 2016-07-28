@@ -192,10 +192,6 @@ Replacing [USERNAME] and [PASSWORD] with the Pokemon Club credentials you create
 
 Additionally, you can change the `10` after `-st` to any number. This number indicates the number of steps away from your location it should look, higher numbers being farther.
 
-## Accessing
-
-Open your browser to [`http://localhost:5000`](http://localhost:5000) and keep refreshing as it loads more Pokemon (auto refresh is not implemented yet).
-
 # Other Information
 
 ## Project refactor
