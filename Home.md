@@ -24,7 +24,7 @@ sudo apt-get install python python-pip nodejs npm
 
 ### Red Hat or CentOs or Fedora
 
-You can install required packages on Red Hat by running the following command:
+You can install the required packages on Red Hat by running the following command:
 
 You may also need to install the EPEL repository to install python-pip and python-devel.
 ```
@@ -37,16 +37,16 @@ yum install python python-pip nodejs npm python-devel
 
 ### openSUSE
 
-You can install required packages on openSUSE by running the following command:
+You can install the required packages on openSUSE by running the following command:
 
 ```
 sudo zypper in python python-pip nodejs npm python-devel python-wsgiref
 ```
 ### OS X
 
-OS X comes with some outdated Python packages. (These instructions tested on OS X El Capitan)
+OS X comes with some outdated Python packages (these instructions were tested on OS X El Capitan). 
 
-You will need to install `pip`, then upgrade a few python packages. 
+You will need to install `pip` and then upgrade a few python packages. 
 
 Instructions (run everything, each on its own line):
 
@@ -62,11 +62,11 @@ To install node and npm, download and install the installer from https://nodejs.
 
 ### Windows
 
-Download Python [here](https://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi) and install. When installing check that python location gets appended to path. Then download [pip](https://bootstrap.pypa.io/get-pip.py) (right click that link and choose "Save Link As"), and double click the file you downloaded, assuming you installed Python correctly.
+Download [Python 2](https://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi) and install it. When installing check that the python location gets appended to the path. Then download [pip](https://bootstrap.pypa.io/get-pip.py) (right click that link and choose "Save Link As"), and double click the file you downloaded, assuming you installed Python correctly.
 
 Download NodeJS [here](https://nodejs.org/en/download/) and install.
 
-There is a one-click setup for Windows. After you've installed Python, go into the `Easy Setup` folder and run `setup.bat`. This should install `pip` and the dependencies for you, and put your Google API key into the right place.
+:information_source: There is a one-click setup for Windows. After you've installed Python, go into the `Easy Setup` folder and run `setup.bat`. This should install `pip` and the dependencies for you, and put your Google API key into the right place.
 
 ## Installation Complete
 
@@ -149,8 +149,8 @@ optional arguments:
 
 ## Credentials and Downloading
 
-Create a Pokemon Club account [on their official website] to be used by the program to search for Pokemon. This generally shouldn't be the same as your main Trainer account you personally use. As of 7/21/2016 this page is unavailable most of the time, refresh the page every 5-10 minutes and it should allow signups eventually.
-You can also use a Google account. For both services, you can login without ever connecting to the actual game. 
+It is advised to create a separate [Pokemon Club account (on their official website)](https://club.pokemon.com/us/pokemon-trainer-club/sign-up/) to be used by the program to search for Pokemon. It's ill-advised to use the same account as that you use for the app. If the page is unavailable refresh the page every 5-10 minutes and it should allow signups eventually.
+It's also possible to use a Google account, in case of both services you can login without ever connecting to the actual game. 
 
 Then, download one of the following branches below:
 
@@ -177,7 +177,7 @@ Then enter the following:
 pip install -r requirements.txt
 npm install
 ```
-*On openSUSE and possibly other Linux distributions you may have to run 'pip2' instead of 'pip' as 'pip' might run the incompatible Pyhton 3 version of pip.*
+*:information_source: On openSUSE and possibly other Linux distributions you may have to run 'pip2' instead of 'pip' as 'pip' might run the incompatible Python 3 version of pip.*
 
 ## Google Maps API key
 
@@ -200,6 +200,8 @@ python runserver.py -a google -u [USERNAME] -p [PASSWORD] -st 10 -k [Google Maps
 Replacing [USERNAME] and [PASSWORD] with the Pokemon Club credentials you created previously, and [LOCATION] with any location, for example `Washington, D.C` or latitude and longitude coordinates, such as `38.9072 77.0369`.
 
 Additionally, you can change the `10` after `-st` to any number. This number indicates the number of steps away from your location it should look, higher numbers being farther.
+
+*:information_source: If there's less Pokémon showing up on the map then there actually are please append `-t 1` (or `--thread 1`) to the runserver.py command (Please edit this wiki page by removing this line once [the bug](https://github.com/AHAAAAAAA/PokemonGo-Map/issues/1463) is fixed)*
 
 # Other Information
 
