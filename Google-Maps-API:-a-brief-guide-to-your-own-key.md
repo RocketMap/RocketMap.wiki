@@ -1,1 +1,1 @@
-pikachu
+See https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API-Key
