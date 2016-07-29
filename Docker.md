@@ -41,7 +41,7 @@ The above command does the following:
 * `-p 5000:5000` - Attaches port 5000 of the container to your computer on port 5000.
 * Passes all the command-line arguments as normal.
 
-The map is being served off your computer's IP address on port 5000 (e.g. http://192.168.1.100:5000)
+The map is being served off your computer's IP address on port 5000 (e.g. http://192.168.1.100:5000). On a Mac often it is http://192.168.99.100:5000/
 
 ## Advanced Topics
 
