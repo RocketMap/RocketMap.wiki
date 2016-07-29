@@ -35,6 +35,13 @@ yum install epel-release
 yum install python python-pip nodejs npm python-devel
 ```
 
+### openSUSE
+
+You can install required packages on openSUSE by running the following command:
+
+```
+sudo zypper in python python-pip nodejs npm python-devel python-wsgiref
+```
 ### OS X
 
 OS X comes with some outdated Python packages. (These instructions tested on OS X El Capitan)
@@ -170,6 +177,8 @@ Then enter the following:
 pip install -r requirements.txt
 npm install
 ```
+*On openSUSE and possibly other Linux distributions you may have to run 'pip2' instead of 'pip' as 'pip' might run the incompatible Pyhton 3 version of pip.*
+
 ## Google Maps API key
 
 You will need to generate your own Google Maps API key and place it in your program directory to use this program. Here's a [wiki entry](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API-Key) on how to do this part.
