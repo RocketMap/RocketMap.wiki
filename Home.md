@@ -201,7 +201,7 @@ Replacing [USERNAME] and [PASSWORD] with the Pokemon Club credentials you create
 
 Additionally, you can change the `10` after `-st` to any number. This number indicates the number of steps away from your location it should look, higher numbers being farther.
 
-*:information_source: If there's less Pokémon showing up on the map then there actually are please append `-t 1` (or `--thread 1`) to the runserver.py command (Please edit this wiki page by removing this line once [the bug](https://github.com/AHAAAAAAA/PokemonGo-Map/issues/1463) is fixed)*
+*:information_source: If there's less Pokémon showing up on the map that there actually are please append `-t 1` (or `--thread 1`) to the runserver.py command (Please edit this wiki page by removing this line once [the bug](https://github.com/AHAAAAAAA/PokemonGo-Map/issues/1463) is fixed)*
 
 # Other Information
 
