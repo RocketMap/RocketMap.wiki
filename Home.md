@@ -19,7 +19,7 @@ Installation will require Python 2.7 and Pip. If you already have these you can 
 You can install the required packages on Ubuntu by running the following command:
 
 ```
-sudo apt-get install python python-pip nodejs npm
+sudo apt-get install python python-pip nodejs nodejs-legacy npm
 ```
 
 ### Red Hat or CentOs or Fedora
