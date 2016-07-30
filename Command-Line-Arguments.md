@@ -6,7 +6,7 @@ General Usage:
 
 ```
 usage: runserver.py [-h] [-a AUTH_SERVICE] [-u USERNAME] [-p PASSWORD]
-                    [-l LOCATION] [-st STEP_LIMIT] [-sd SCAN_DELAY]
+                    [-l LOCATION] [-st STEP_LIMIT] [-sd SCAN_DELAY] [-cd]
                     [-td THREAD_DELAY] [-ld LOGIN_DELAY] [-dc] [-H HOST]
                     [-P PORT] [-L LOCALE] [-c] [-d] [-m] [-ns] [-os] [-fl] -k
                     GMAPS_KEY [-C] [-D DB] [-t NUM_THREADS] [-np] [-ng] [-nk]
@@ -53,4 +53,5 @@ usage: runserver.py [-h] [-a AUTH_SERVICE] [-u USERNAME] [-p PASSWORD]
 `-L LOCALE` - Locale for Pokemon names: default en, check locale folder for more options.  
 `-d` - Debug Mode.  
 `-D DB`  - Change the name of the database file, default is `pogom.db`.  
-`-t` - Number of threads, default is set to 1.  
+`-t` - Number of threads, default is set to 1. 
+`-cd` - Empties the existing database. 
