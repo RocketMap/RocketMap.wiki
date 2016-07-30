@@ -53,5 +53,5 @@ usage: runserver.py [-h] [-a AUTH_SERVICE] [-u USERNAME] [-p PASSWORD]
 `-L LOCALE` - Locale for Pokemon names: default en, check locale folder for more options.  
 `-d` - Debug Mode.  
 `-D DB`  - Change the name of the database file, default is `pogom.db`.  
-`-t` - Number of threads, default is set to 1. 
+`-t` - Number of threads, default is set to 1.      
 `-cd` - Empties the existing database. 
