@@ -16,7 +16,7 @@ Assuming the following:
 
 3. Create a file /etc/nginx/conf.d/pokemongo-map.conf and place the following in it:
   - create pokemongo-map.conf `nano /etc/nginx/conf.d/pokemongo-map.conf`
-  - If you want to access your maps at www.YourDomain.com/go :
+  - If you want to access your maps at `www.YourDomain.com/go/`: (note the trailing slash!)
   ```
         location /go/ {
            proxy_pass http://127.0.0.1:5000/;
