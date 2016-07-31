@@ -17,7 +17,7 @@ git clone https://github.com/AHAAAAAAA/PokemonGo-Map.git
 The build instructions are located in the `Dockerfile`.  It will build the image same way on my machine as it builds on yours.  We KNOW it will work.  This command creates a docker image called `pogomap`.
 
 ```
-docker build -t pogomap .
+docker build -t pogomap PokemonGo-Map
 ```
 
 A docker image is a *read-only* template you can spawn multiple containers off of.  To run PokemonGo map multiple times, with multiple accounts, you use one (1) image, and have multiple containers using that SAME image.
