@@ -59,7 +59,7 @@ sudo zypper in python python-pip nodejs npm python-devel python-wsgiref
 You can install the required packages on Arch Linux by running the following command
 
 ```
-sudo pacman -S python python-pip nodejs nodejs-legacy npm
+sudo pacman -S python2 python2-pip nodejs npm
 ```
 
 
