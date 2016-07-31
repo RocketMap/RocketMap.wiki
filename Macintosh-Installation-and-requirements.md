@@ -48,15 +48,17 @@ If you got your own API Key, open the *config.ini* (clone *config.ini.example* f
 
 Now we are ready to start the map.
 
-A full list of parameters you can use with the map and what they mean can be found [here](https://github.com/AHAAAAAAA/PokemonGo-Map#usage). This guide will only cover the important ones:
+A full list of parameters you can use with the map and what they mean can be found [here](https://www.jonaharagon.com/PoGoMapWiki/#!Usage.md). This guide will only cover the important ones:
 
 -a: Use either `ptc` or `google` for the login  
 -u: Your Username  
 -p: Your Password  
 -l: The location you want to scan for Pokémon. You can try something like `La tour Eiffel, Paris`, your street or exact coordinates in this format: `47.6062100 -122.3320700`  
--st: The amount of steps to take (5 steps is approximately a 1.2km radius according to [this list](https://github.com/AHAAAAAAA/PokemonGo-Map#usage))  
+-st: The amount of steps to take (5 steps is approximately a 1.2km radius (this information is outdated))  
 
 > **Note**: It's recommended that you create a dummy account to use this Map with in order to prevent your real account from getting (soft)banned.
+
+> **Note**: If you use a Google account that has 2FA (two factor authentication) enabled, see "Can I sign in with Google?" in the [FAQ](https://www.jonaharagon.com/PoGoMapWiki/#!FAQ.md#Can_I_sign_in_with_Google?).
 
 The final command should look like this (for master branch):
 `python runserver.py -a ptc -u johndoe -p ilovemama -l "400 Broad St, Seattle, WA 98109, USA" -st 5`
