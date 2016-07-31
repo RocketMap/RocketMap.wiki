@@ -39,3 +39,35 @@ The POST request made by PokemonGo-Map will contain the following data for each 
 
 ## Configuring Webhooks
 Add `-wh http://my-webhook/location` argument when starting Pokemon Go Map (runserver.py) to define the location of your webhook. You can add this argument multiple times with different webhook locations to define multiple webhooks.
+
+## Example Implementation in Node
+
+The following is a basic node server that can be used to receive and log events on port 9876:
+
+```javascript
+var express = require('express');
+var bodyParser = require("body-parser");
+
+var app = express();
+app.use(bodyParser.urlencoded({extended : true}));
+app.use(bodyParser.json());
+
+var server = require('http').Server(app);
+var port = process.env.PORT || 9876;
+
+server.listen(port, function (err) {
+  console.log('Running server on port ' + port);
+});
+
+app.post('/', function(req, res) {
+    console.log(req.body.message);
+    console.log(req.body.type)
+});
+```
+
+To use this, PokemonGo-Map would be run with the following parameters:
+
+```
+python runserver.py -a ptc -u [username] -p [password] -l "Location or lat/lon" -st 15 -k [google maps api key] -wh http://localhost:9876
+```
+
