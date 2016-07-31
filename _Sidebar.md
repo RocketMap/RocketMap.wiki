@@ -39,3 +39,4 @@
 **Troubleshooting**
 
 [Windows Environment Fix](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Environment-Variables-fix)
+[HTTP 403 Error](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/HTTP-403-Forbidden-Error)
