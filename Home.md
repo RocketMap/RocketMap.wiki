@@ -226,7 +226,7 @@ Additionally, you can change the `10` after `-st` to any number. This number ind
 
 ## HowTo make Map accessible in Windows Host with VMWare Linux Guest
 Enter the following in terminal:  
-sudo iptables -A INPUT -i eth0-p tcp --dport 5000 -j ACCEPT  
+sudo iptables -A INPUT -i eth0 -p tcp --dport 5000 -j ACCEPT  
 sudo sysctl -w net.ipv4.conf.eth0.route_localnet=1  
 sudo iptables -t nat -A PREROUTING -p tcp --dport 5000 -j DNAT --to-destination 127.0.0.1:5000  
   
