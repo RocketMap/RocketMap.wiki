@@ -53,6 +53,16 @@ You can install the required packages on openSUSE by running the following comma
 ```
 sudo zypper in python python-pip nodejs npm python-devel python-wsgiref
 ```
+
+### Arch
+
+You can install the required packages on Arch Linux by running the following command
+
+```
+sudo pacman -S python python-pip nodejs nodejs-legacy npm
+```
+
+
 ### OS X
 
 OS X comes with some outdated Python packages (these instructions were tested on OS X El Capitan). 
