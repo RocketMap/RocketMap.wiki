@@ -34,7 +34,7 @@ Now we have all PokemonGo-Map files inside our Documents folder. Git clone autom
 
 Go to [this page](https://console.developers.google.com/flows/enableapi?apiid=maps_backend,geocoding_backend,directions_backend,distance_matrix_backend,elevation_backend,places_backend&keyType=CLIENT_SIDE&reusekey=true) to get your own Google Maps API Key. **Additionally, you do not need to just get the key but you need to ensure the Google Maps JavaScript API is enabled for your account.** This is done from the homepage of the Google developer tools. Just getting the key alone does not automatically enable the JavaScript API that is necessary for the application.
 
-If you got your own API Key, open the *config.ini* (clone config.ini.example file and remove .example extension) file inside the *PokemonGo-Map/config* folder. You can edit that file with Mac's built in text editor. Now put the API key in the `gmaps-key:` line and remove the `#`.
+If you got your own API Key, open the *config.ini* (clone *config.ini.example* file and remove *.example* extension) file inside the *PokemonGo-Map/config* folder. You can edit that file with Mac's built in text editor. Now put the API key in the `gmaps-key:` line and remove the `#`.
 
 ### Step 6: Setup PokemonGo-Map
 
