@@ -224,7 +224,16 @@ Additionally, you can change the `10` after `-st` to any number. This number ind
 
 *:information_source: If there's less Pokémon showing up on the map than there actually are please append `-t 1` (or `--thread 1`) to the runserver.py command (Please edit this wiki page by removing this line once [the bug](https://github.com/AHAAAAAAA/PokemonGo-Map/issues/1463) is fixed)*
 
-# Other Information
+## HowTo make Map accesible in Windows Host with VMWare Linux Guest
+Enter the following in terminal:
+sudo iptables -A INPUT -i eth0-p tcp --dport 5000 -j ACCEPT
+sudo sysctl -w net.ipv4.conf.eth0.route_localnet=1
+sudo iptables -t nat -A PREROUTING -p tcp --dport 5000 -j DNAT --to-destination 127.0.0.1:5000
+
+Note: Replace all occurences of eth0 with the name of your network adapter in VMWare guest. You can find out your network adapter name using:
+ifconfig
+
+## Other Information
 
 ## Project refactor
 As of 2016-07-20, support for the first implementation 'example.py' was dropped.<br/>
