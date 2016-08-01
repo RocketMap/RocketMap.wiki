@@ -42,7 +42,7 @@ If you got your own API Key, open the *config.ini* (clone *config.ini.example* f
 
 1. Navigate into PokemonGo-Map folder. `cd ~/Documents/PokemonGo-Map`
 
-2. Install specific python requirements `curl https://bootstrap.pypa.io/get-pip.py > get-pip.py && sudo python ./get-pip.py && sudo -H easy_install --upgrade six && sudo -H easy_install --upgrade setuptools && sudo -H pip install requirements.txt`
+2. Install specific python requirements `curl https://bootstrap.pypa.io/get-pip.py > get-pip.py && sudo python ./get-pip.py && sudo -H easy_install --upgrade six && sudo -H easy_install --upgrade setuptools && sudo -H pip install -r requirements.txt`
 
 ### Step 7: Start PokemonGo-Map
 
