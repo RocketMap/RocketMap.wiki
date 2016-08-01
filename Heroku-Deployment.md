@@ -24,7 +24,12 @@ heroku config:set GMAPS_KEY=inseryourgmapskeyhere
 heroku config:set EXTRA_ARGS=optional_extra_arguments
 ```
 
-4. Push the project develop branch to the master branch on Heroku
+4. Add nodejs buildpack
+```
+heroku buildpacks add --index 1 heroku/nodejs
+```
+
+5. Push the project develop branch to the master branch on Heroku
 ```
 git checkout develop
 git push heroku develop:master
