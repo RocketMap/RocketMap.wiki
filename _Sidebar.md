@@ -12,7 +12,7 @@
 
 [Windows](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Windows-Installation-and-requirements)
 
-[Macintosh OSX](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Macintosh-Installation-and-requirements)
+[OS X](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Macintosh-Installation-and-requirements)
 
 [Docker (Multi-platform)](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Docker)
 
