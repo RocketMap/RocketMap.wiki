@@ -5,3 +5,4 @@ _**Also, if you're provider is blocked add it to the list below.**_
 # Blocked Providers
 
 * Heroku
+* Digital Ocean
