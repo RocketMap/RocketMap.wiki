@@ -14,11 +14,15 @@ Check the "User Data" box lower on the page and enter the following:
 #!/bin/bash
 
 apt-get -y update
-apt-get -y install python python-pip git
-git clone https://github.com/AHAAAAAAA/PokemonGo-Map.git /root/PoGoMap
-cd /root/PoGoMap
+apt-get -y install git nodejs npm python-pip nodejs-legacy python-dev
+git clone -b develop https://github.com/AHAAAAAAA/PokemonGo-Map.git
+cd PokemonGo-Map/
 pip install -r requirements.txt
-python runserver.py -u [USERNAME] -p [PASSWORD] -st 10 -k [Google Maps API key] -l "[LOCATION]" -H 0.0.0.0 -P 80
+npm install
+npm install -g grunt-cli
+npm install node-sass
+grunt build
+python ./runserver.py -u [USERNAME] -p [password] -st 10 -k "[GMAPS API KEY]" -l "[LOCATION]" -H 0.0.0.0 -P 80
 ```
 
 **Important:** Be sure to replace `[USERNAME]`, `[PASSWORD]`, `[API Key]`, and `[LOCATION]` with your Pokemon Trainers Club Username and Password, your Google Maps API Key, and your location (Latitude and Longitude), respectively. You will be able to change locations later on the site.
