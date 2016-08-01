@@ -6,3 +6,4 @@ _**Also, if your provider is blocked please add it to the list below.**_
 
 * Heroku
 * Digital Ocean
+* AWS - Amazon Web Services
