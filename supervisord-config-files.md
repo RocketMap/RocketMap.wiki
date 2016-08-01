@@ -13,16 +13,6 @@ Create directory `~/supervisor`, and `~/supervisor/procs.d`
 
 Create file `~/supervisor/supervisord.conf`:
 
-	; Sample supervisor config file.
-	;
-	; For more information on the config file, please see:
-	; http://supervisord.org/configuration.html
-	;
-	; Notes:
-	;  - Shell expansion ("~" or "$HOME") is not supported.  Environment
-	;    variables can be expanded using this syntax: "%(ENV_HOME)s".
-	;  - Comments must have a leading space: "a=b ;comment" not "a=b;comment".
-
 	[unix_http_server]
 	file=/tmp/supervisor.sock   ; (the path to the socket file)
 	;chmod=0700                 ; socket file mode (default 0700)
@@ -67,96 +57,11 @@ Create file `~/supervisor/supervisord.conf`:
 	;prompt=mysupervisor         ; cmd line prompt (default "supervisor")
 	;history_file=~/.sc_history  ; use readline history if available
 
-	; The below sample program section shows all possible program subsection values,
-	; create one or more 'real' program: sections to be able to control them under
-	; supervisor.
-
-	;[program:theprogramname]
-	;command=/bin/cat              ; the program (relative uses PATH, can take args)
-	;process_name=%(program_name)s ; process_name expr (default %(program_name)s)
-	;numprocs=1                    ; number of processes copies to start (def 1)
-	;directory=/tmp                ; directory to cwd to before exec (def no cwd)
-	;umask=022                     ; umask for process (default None)
-	;priority=999                  ; the relative start priority (default 999)
-	;autostart=true                ; start at supervisord start (default: true)
-	;startsecs=1                   ; # of secs prog must stay up to be running (def. 1)
-	;startretries=3                ; max # of serial start failures when starting (default 3)
-	;autorestart=unexpected        ; when to restart if exited after running (def: unexpected)
-	;exitcodes=0,2                 ; 'expected' exit codes used with autorestart (default 0,2)
-	;stopsignal=QUIT               ; signal used to kill process (default TERM)
-	;stopwaitsecs=10               ; max num secs to wait b4 SIGKILL (default 10)
-	;stopasgroup=false             ; send stop signal to the UNIX process group (default false)
-	;killasgroup=false             ; SIGKILL the UNIX process group (def false)
-	;user=chrism                   ; setuid to this UNIX account to run the program
-	;redirect_stderr=true          ; redirect proc stderr to stdout (default false)
-	;stdout_logfile=/a/path        ; stdout log path, NONE for none; default AUTO
-	;stdout_logfile_maxbytes=1MB   ; max # logfile bytes b4 rotation (default 50MB)
-	;stdout_logfile_backups=10     ; # of stdout logfile backups (default 10)
-	;stdout_capture_maxbytes=1MB   ; number of bytes in 'capturemode' (default 0)
-	;stdout_events_enabled=false   ; emit events on stdout writes (default false)
-	;stderr_logfile=/a/path        ; stderr log path, NONE for none; default AUTO
-	;stderr_logfile_maxbytes=1MB   ; max # logfile bytes b4 rotation (default 50MB)
-	;stderr_logfile_backups=10     ; # of stderr logfile backups (default 10)
-	;stderr_capture_maxbytes=1MB   ; number of bytes in 'capturemode' (default 0)
-	;stderr_events_enabled=false   ; emit events on stderr writes (default false)
-	;environment=A="1",B="2"       ; process environment additions (def no adds)
-	;serverurl=AUTO                ; override serverurl computation (childutils)
-
-	; The below sample eventlistener section shows all possible
-	; eventlistener subsection values, create one or more 'real'
-	; eventlistener: sections to be able to handle event notifications
-	; sent by supervisor.
-
-	;[eventlistener:theeventlistenername]
-	;command=/bin/eventlistener    ; the program (relative uses PATH, can take args)
-	;process_name=%(program_name)s ; process_name expr (default %(program_name)s)
-	;numprocs=1                    ; number of processes copies to start (def 1)
-	;events=EVENT                  ; event notif. types to subscribe to (req'd)
-	;buffer_size=10                ; event buffer queue size (default 10)
-	;directory=/tmp                ; directory to cwd to before exec (def no cwd)
-	;umask=022                     ; umask for process (default None)
-	;priority=-1                   ; the relative start priority (default -1)
-	;autostart=true                ; start at supervisord start (default: true)
-	;startsecs=1                   ; # of secs prog must stay up to be running (def. 1)
-	;startretries=3                ; max # of serial start failures when starting (default 3)
-	;autorestart=unexpected        ; autorestart if exited after running (def: unexpected)
-	;exitcodes=0,2                 ; 'expected' exit codes used with autorestart (default 0,2)
-	;stopsignal=QUIT               ; signal used to kill process (default TERM)
-	;stopwaitsecs=10               ; max num secs to wait b4 SIGKILL (default 10)
-	;stopasgroup=false             ; send stop signal to the UNIX process group (default false)
-	;killasgroup=false             ; SIGKILL the UNIX process group (def false)
-	;user=chrism                   ; setuid to this UNIX account to run the program
-	;redirect_stderr=false         ; redirect_stderr=true is not allowed for eventlisteners
-	;stdout_logfile=/a/path        ; stdout log path, NONE for none; default AUTO
-	;stdout_logfile_maxbytes=1MB   ; max # logfile bytes b4 rotation (default 50MB)
-	;stdout_logfile_backups=10     ; # of stdout logfile backups (default 10)
-	;stdout_events_enabled=false   ; emit events on stdout writes (default false)
-	;stderr_logfile=/a/path        ; stderr log path, NONE for none; default AUTO
-	;stderr_logfile_maxbytes=1MB   ; max # logfile bytes b4 rotation (default 50MB)
-	;stderr_logfile_backups=10     ; # of stderr logfile backups (default 10)
-	;stderr_events_enabled=false   ; emit events on stderr writes (default false)
-	;environment=A="1",B="2"       ; process environment additions
-	;serverurl=AUTO                ; override serverurl computation (childutils)
-
-	; The below sample group section shows all possible group values,
-	; create one or more 'real' group: sections to create "heterogeneous"
-	; process groups.
-
-	;[group:thegroupname]
-	;programs=progname1,progname2  ; each refers to 'x' in [program:x] definitions
-	;priority=999                  ; the relative start priority (default 999)
-
-	; The [include] section can just contain the "files" setting.  This
-	; setting can list multiple files (separated by whitespace or
-	; newlines).  It can also contain wildcards.  The filenames are
-	; interpreted as relative to this file.  Included files *cannot*
-	; include files themselves.
-
 	[program:webserver]
-	command=/usr/bin/python ./runserver.py -os -C -t 20 -l "INITIAL LOCATION" -fl
-	process_name=webserver
+	command==/usr/bin/python /opt/PokeGo-Map/runserver.py -os -t 8 -l 'INITIAL LOCATION'
+	process_name=Webserver
 	numprocs=1
-	directory=/opt/pogo/
+	directory=/opt/PokeGo-Map/
 	startsec=15
 	startretries=3
 	autorestart=true
@@ -171,11 +76,10 @@ In this file, change `user=`, `directory=` and `command=` to reflect your userna
 
 Create file `~/supervisor/sample.ini`:
 
-	[program:workerWRK]
-	command=/usr/bin/python ./runserver.py -ns -l "LOC"
-	process_name=worker_WRK
+	[program:PokeGoMapWorkerWRK]
+	command=/usr/bin/python /opt/PokeGo-Map/runserver.py -ns -l "LOC" -st 5 -t 1 -sd 3 -a ptc -u USER -p PASS
 	numprocs=1
-	directory=/opt/pogo/
+	directory=/opt/PokeGo-Map/
 	startsec=15
 	startretries=3
 	autorestart=true
@@ -187,16 +91,29 @@ In this file, change the `directory=` line to point to the directory where your 
 
 Create file `~/supervisor/gen-workers.sh`:
 
-	#!/bin/bash
-	#cleaning up directory
-	rm -f procs.d/*.ini
-	WORKER=0
-	while read LINE; do
-	  WORKER=$((WORKER+1))
-	  cp sample.ini procs.d/worker_$WORKER.ini
-	  sed -i'' "s/WRK/$WORKER/" procs.d/worker_$WORKER.ini
-	  sed -i'' "s/LOC/$LINE/" procs.d/worker_$WORKER.ini
-	done < coords.txt
+    #!/bin/bash
+    
+    #cleaning up directory
+    rm -f procs.d/*.ini
+
+    #PTC account prefix before the numbers
+    prefix="PREFIXHERE"
+
+    #variables
+    worker=0
+    account=0
+
+    #loop
+    while read -r line; do
+      worker=$((worker+1))
+      account=$((account+1))
+      printf -v n "%02d" $worker
+      cp sample.ini procs.d/worker_$n.ini
+      sed -i'' "s/WRK/$n/" procs.d/worker_$n.ini
+      sed -i'' "s/LOC/$line/" procs.d/worker_$n.ini
+      sed -i'' "s/USER/$prefix$account/" procs.d/worker_$n.ini
+    done < coords.txt
+
 
 Create file `~/supervisor/coords.txt`:
 
