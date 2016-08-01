@@ -22,7 +22,7 @@ npm install
 npm install -g grunt-cli
 npm install node-sass
 grunt build
-python ./runserver.py -u [USERNAME] -p [password] -st 10 -k "[GMAPS API KEY]" -l "[LOCATION]" -H 0.0.0.0 -P 80
+python ./runserver.py -u [USERNAME] -p [PASSWORD] -st 10 -k "[GMAPS API KEY]" -l "[LOCATION]" -H 0.0.0.0 -P 80
 ```
 
 **Important:** Be sure to replace `[USERNAME]`, `[PASSWORD]`, `[API Key]`, and `[LOCATION]` with your Pokemon Trainers Club Username and Password, your Google Maps API Key, and your location (Latitude and Longitude), respectively. You will be able to change locations later on the site.
