@@ -54,4 +54,5 @@ usage: runserver.py [-h] [-a AUTH_SERVICE] [-u USERNAME] [-p PASSWORD]
 `-d` - Debug Mode.  
 `-D DB`  - Change the name of the database file, default is `pogom.db`.  
 `-t` - Number of threads, default is set to 1.      
-`-cd` - Empties the existing database. 
+`-cd` - Empties the existing database.
+'-nsc' - Disables the front-end search switch.
