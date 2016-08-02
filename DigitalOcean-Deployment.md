@@ -34,7 +34,7 @@ Once you have that, create your Droplet. Setup will take a few minutes initially
 On the first boot the server will start automatically so this step isn't necessary, however if you have to restart the Droplet for any reason, you can start PoGoMap with the following two commands:
 
 ```
-cd /root/PoGoMap
+cd /PokemonGo-Map/
 python runserver.py -u [USERNAME] -p [PASSWORD] -st 10 -k [Google Maps API key] -l "[LOCATION]" -H 0.0.0.0 -P 80
 ```
 
