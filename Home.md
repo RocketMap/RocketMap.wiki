@@ -19,7 +19,7 @@ Installation will require Python 2.7 and Pip. If you already have these you can 
 You can install the required packages on Ubuntu by running the following command:
 
 ```
-sudo apt-get install python python-pip nodejs nodejs-legacy npm
+sudo apt-get install python python-pip python-dev nodejs nodejs-legacy npm
 ```
 
 ### How to get it up & running (grunt included) on a fresh Ubuntu 16.04 VPS/VM. root is implied.
