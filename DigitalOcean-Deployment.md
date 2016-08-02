@@ -41,3 +41,5 @@ python runserver.py -u [USERNAME] -p [PASSWORD] -st 10 -k [Google Maps API key] 
 This process will be terminated upon logout, to run it in the background simply append `&` to the end. See [this DigitalOcean tutorial](https://www.digitalocean.com/community/tutorials/how-to-use-bash-s-job-control-to-manage-foreground-and-background-processes) for more information on background processes.
 
 Credit: [JonahAragon](https://github.com/JonahAragon)
+
+Note; as per the [403 error Wiki page](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/HTTP-403-Forbidden-Error) Digital Ocean may now be a blocked provider.
