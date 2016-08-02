@@ -86,3 +86,7 @@ pause
 Now that we have our .bat created, We need to adjust the Arguments section on the spreadsheet. If you used the command for location_generator.py with -st set to 10, you need to change each line in the spreadsheet to -st 10 as well.
 
 Now, we are going to copy and paste the last column of the spreadsheet, based on colors, into the space above in the .bat file designated for the commands. Save the file, then double click the .bat to start the workers!
+
+## Beehive Visual Explanation:
+
+![Beehive Visual](http://i304.photobucket.com/albums/nn186/solecajun/Beehive%20Explanation.png)
