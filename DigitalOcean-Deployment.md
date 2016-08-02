@@ -38,4 +38,6 @@ cd /root/PoGoMap
 python runserver.py -u [USERNAME] -p [PASSWORD] -st 10 -k [Google Maps API key] -l "[LOCATION]" -H 0.0.0.0 -P 80
 ```
 
+This process will be terminated upon logout, to run the process in the background simply append `&` to the end. See [this DigitalOcean tutorial](https://www.digitalocean.com/community/tutorials/how-to-use-bash-s-job-control-to-manage-foreground-and-background-processes) for more information on background processes.
+
 Credit: [JonahAragon](https://github.com/JonahAragon)
