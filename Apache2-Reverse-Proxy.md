@@ -12,7 +12,7 @@ Assuming the following:
 
 
 3. Create a file /etc/apache2/sites-available/pokemongo-map.conf
-   pokemongo-map.conf `sudo nano /etc/apache2/sites-available/pokemongo-map.conf`
+   `sudo nano /etc/apache2/sites-available/pokemongo-map.conf`
   - copy pasta:
   ```
         <VirtualHost *:80>
