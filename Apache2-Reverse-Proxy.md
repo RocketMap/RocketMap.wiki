@@ -62,4 +62,5 @@ Assuming the following:
 4. Test your Apache2 config: `sudo service apachectl configtest`
 5. Enable your new config: `sudo a2ensite pokemongo-map`
 6. Reload your Apache2 service: `service apache2 reload`
-7. You can now access it by `http://yourdomain.com/go` or `http://pokemongo.yourdomain.com`
+7. You can now access it by going to:
+   `http://yourdomain.com/go` or `http://pokemongo.yourdomain.com`
