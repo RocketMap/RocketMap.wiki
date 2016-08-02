@@ -11,8 +11,8 @@ Assuming the following:
         sudo a2enmod proxy proxy_http proxy_connect ssl rewrite
 
 
-3. Create a file /etc/apache2/sites-available/pokemongo-map.conf and place the following in it:
-  - create pokemongo-map.conf `sudo nano /etc/apache2/sites-available/pokemongo-map.conf`
+3. Create a file /etc/apache2/sites-available/pokemongo-map.conf
+   pokemongo-map.conf `sudo nano /etc/apache2/sites-available/pokemongo-map.conf`
   - copy pasta:
   ```
         <VirtualHost *:80>
