@@ -24,7 +24,10 @@
 
 [Using Webhooks](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Using-Webhooks)
 
+[nginx Reverse Proxy](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/nginx-Reverse-Proxy)
+
 [Apache2 Reverse Proxy](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Apache2-Reverse-Proxy)
+
 
 **Cloud Deployment**
 
@@ -36,7 +39,6 @@
 
 **Unsupported**
 
-[nginx Reverse Proxy](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/nginx-Reverse-Proxy)
 
 **Troubleshooting**
 
