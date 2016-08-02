@@ -24,6 +24,8 @@
 
 [Using Webhooks](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Using-Webhooks)
 
+[Apache2 Reverse Proxy](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Apache2-Reverse-Proxy)
+
 **Cloud Deployment**
 
 [Heroku Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Heroku-Deployment)
