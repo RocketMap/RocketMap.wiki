@@ -8,3 +8,4 @@ _**Also, if your provider is blocked please add it to the list below.**_
 * Digital Ocean
 * AWS - Amazon Web Services
 * Azure
+* Vultr
