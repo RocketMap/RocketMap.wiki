@@ -1,3 +1,5 @@
+## CAUTION: Heroku has been IP blocked by Niantic and your map as of the July 31 release, will not run from Heroku. That means Heroku Deploys may be effectively dead unless the IP that pings Niantic is tunneled from somewhere else.
+
 ### Documentation
 
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://dashboard.heroku.com/new?button-url=https://github.com/AHAAAAAAA/PokemonGo-Map/tree/develop&template=https://github.com/AHAAAAAAA/PokemonGo-Map/tree/develop)
