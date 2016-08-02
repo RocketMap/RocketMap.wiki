@@ -49,8 +49,8 @@ Assuming the following:
 
         </VirtualHost>
   ```
-  - If you want to access your maps at pokemongo.yourdomain.com: Keep it just like it is
-  - If you want to access your maps at `yourdomain.com/go/`: (note the trailing slash!)
+  - If you want your maps at pokemongo.yourdomain.com: Keep it just like it is
+  - If you want your maps at `yourdomain.com/go/`: (note the trailing slash!)
   ```
         (take out ServerName)
         ProxyPass /go/ http://127.0.0.1:7777/
