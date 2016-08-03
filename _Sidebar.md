@@ -34,6 +34,8 @@
 
 [Heroku Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Heroku-Deployment)
 
+[IBM Bluemix Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Bluemix-Deployment)
+
 [DigitalOcean Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/DigitalOcean-Deployment)
 
 [Amazon ECS Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Running-on-Amazon-ECS)
