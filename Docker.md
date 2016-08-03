@@ -45,6 +45,43 @@ The map is being served off your computer's IP address on port 5000 (e.g. http:/
 
 ## Advanced Topics
 
+### Raspberry Pi
+The Docker containers referenced will not work on ARM-based systems. You'll see things like `exec format error` and the `docker build` command will fail.
+
+To get it working on your Raspberry Pi, you'll need to compile the base containers from scratch on your Pi, which is going to take quite some time.
+
+Also, because Raspberry Pi's don't represent a large part of the Docker community, we'll need to make some manual updates to get things working.
+
+#### Step 0
+It's probably going to be easier to use `screen` to manage this process, as it will take a couple of hours.
+
+    sudo apt-get install screen
+    
+To use it, type `screen`. This will dump you into a new terminal that you can start and leave running in the background, even if you need to disconnect and reconnect at a different time.
+
+While you're in the `screen` terminal, type `ctrl-a d` to disconnect. To resume the session and check the progress, type `screen -r`.
+
+#### Step 1
+First, we'll need to compile the python container on ARM.
+
+This is going to take a long time!
+
+    curl https://gist.githubusercontent.com/ChrisMagellan/d9299b3100ef1089a2b0046bdb202243/raw docker-python-2.7-alpine-pi > docker-python-2.7-alpine-pi
+    docker build -t python-2.7-alpine-pi - < docker-python-2.7-alpine-pi
+
+#### Step 2
+Clone the repository (as described above)
+#### Step 3
+Edit `Dockerfile` in the repository to reference your custom Python container instead of the x86 version.
+
+    cd PokemonGo-Map
+    nano Dockerfile
+    
+Near the top of the file, change the line `FROM python:2.7-alpine` to `FROM python-2.7-alpine-pi`
+#### Step 4
+Build the Docker container as above. This will also take a long time!
+
+
 ### Background Threads
 
 Replace `-it --rm` with `-d` in the command line above to run it in the background so you can close the window.
