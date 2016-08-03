@@ -63,7 +63,7 @@ sudo pacman -S python2 python2-pip nodejs npm
 ```
 
 
-### OS X
+### OS X (instructions with image [here](https://jonaharagon.github.io/PoGoMapWiki/#!Macintosh-Installation-and-requirements.md))
 
 OS X comes with some outdated Python packages (these instructions were tested on OS X El Capitan). 
 
@@ -81,11 +81,40 @@ sudo -H pip install -r requirements.txt
 
 To install node and npm, download and install the installer from https://nodejs.org/en/download/.
 
-### Windows
+### Windows (instructions with image [here](https://jonaharagon.github.io/PoGoMapWiki/#!Windows-Installation-and-requirements.md))
 
-Download [Python 2](https://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi) and install it. When installing check that the python location gets appended to the path. Then download [pip](https://bootstrap.pypa.io/get-pip.py) (right click that link and choose "Save Link As"), and double click the file you downloaded, assuming you installed Python correctly.
+Download Git for Windows [here](https://git-for-windows.github.io/) and install it.
 
-Download NodeJS [here](https://nodejs.org/en/download/) and install.
+Download Python 2 (latest 2.7.12) [here](https://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi) and install it. **When installing check that the python location gets appended to the PATH enviroment variable!**
+
+Then download [pip](https://bootstrap.pypa.io/get-pip.py) (right click that link and choose "Save Link As"), and double click the file you downloaded, assuming you installed Python correctly.
+
+Download NodeJS (latest 6.3.1) [here](https://nodejs.org/en/download/) and install.
+
+Open a git bash on your PokemonGo-Map folder with mouse's right click -> `Git Bash Here`
+
+Launch
+
+```
+pip install -r requirements.txt
+npm install -g grunt
+npm install -g grunt-cli
+```
+
+(OPTIONAL) For more security fix, upgrade some packages with
+
+```
+npm install graceful-fs@4.1.5
+npm install minimatch@3.0.2
+```
+
+After that, launch
+
+```
+npm install
+```
+
+You are ready!
 
 :information_source: There is a one-click setup for Windows. After you've installed Python, go into the `Easy Setup` folder and run `setup.bat`. This should install `pip` and the dependencies for you, and put your Google API key into the right place.
 
