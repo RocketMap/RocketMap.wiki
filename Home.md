@@ -105,9 +105,9 @@ usage: runserver.py [-h] [-a AUTH_SERVICE] [-u USERNAME] [-p PASSWORD]
                     [-wh [WEBHOOKS [WEBHOOKS ...]]]
 
 Args that start with '--' (eg. -a) can also be set in a config file
-(/home/georgo/bin/PokemonGo-Map/pogom/../config/config.ini or ). The
-recognized syntax for setting (key, value) pairs is based on the INI and YAML
-formats (e.g. key=value or foo=TRUE). For full documentation of the
+(/home/scarept/PokeGo/PokemonGoPortoWorker/pogom/../config/config.ini or ).
+The recognized syntax for setting (key, value) pairs is based on the INI and
+YAML formats (e.g. key=value or foo=TRUE). For full documentation of the
 differences from the standards please refer to the ConfigArgParse
 documentation. If an arg is specified in more than one place, then commandline
 values override config file values which override defaults.
@@ -127,9 +127,9 @@ optional arguments:
   -st STEP_LIMIT, --step-limit STEP_LIMIT
                         Steps
   -sd SCAN_DELAY, --scan-delay SCAN_DELAY
-                        Time delay between requests in scan threads
+                        Time delay between requests in scan threads default 10
   -ld LOGIN_DELAY, --login-delay LOGIN_DELAY
-                        Time delay between each login attempt
+                        Time delay between each login attempt default is 5
   -dc, --display-in-console
                         Display Found Pokemon in Console
   -H HOST, --host HOST  Set web server listening host
@@ -226,8 +226,6 @@ Replacing [USERNAME] and [PASSWORD] with the Pokemon Club credentials you create
 
 Additionally, you can change the `10` after `-st` to any number. This number indicates the number of steps away from your location it should look, higher numbers being farther.
 
-*:information_source: If there's less Pokémon showing up on the map than there actually are please append `-t 1` (or `--thread 1`) to the runserver.py command (Please edit this wiki page by removing this line once [the bug](https://github.com/AHAAAAAAA/PokemonGo-Map/issues/1463) is fixed)*
-
 ## HowTo make Map accessible in Windows Host with VMWare Linux Guest
 1. Set VMWare network to "Bridged Mode"  
   
@@ -245,13 +243,14 @@ ifconfig
 ## Other Information
 
 1. Most effective input setups for finding pokemon:
+For one account:
+*"C:\Python27\python.exe" runserver.py -a ptc/google -u UserName -p Password -l "LOCATION" -st 6 -H 0.0.0.0 -L en -sd 10 -ld 1
 
-*"C:\Python27\python.exe" runserver.py -a ptc/google -u UserName -p Password -l "LOCATION" -st 6 -H 0.0.0.0 -L en -t 2 -sd 5 -ld 1 -td 5 
+For many accounts:
+*"C:\Python27\python.exe" runserver.py -a ptc/google -u UserName -u Username2 -u Username2 -p Password1 -p Password2 -p Password3 -l "LOCATION" -st 6 -H 0.0.0.0 -L en -sd 10 -ld 1
 
---increase -sd from 5?
---decrease -td from 5?
+--increase -sd from 10?
 --Help?  Maybe there should be a discussion?  
---Maybe add one for multiple logins.
 
 ## Project refactor
 As of 2016-07-20, support for the first implementation 'example.py' was dropped.<br/>
