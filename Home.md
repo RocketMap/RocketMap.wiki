@@ -251,6 +251,7 @@ ifconfig
 --increase -sd from 5?
 --decrease -td from 5?
 --Help?  Maybe there should be a discussion?  
+--Maybe add one for multiple logins.
 
 ## Project refactor
 As of 2016-07-20, support for the first implementation 'example.py' was dropped.<br/>
