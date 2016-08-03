@@ -105,7 +105,7 @@ usage: runserver.py [-h] [-a AUTH_SERVICE] [-u USERNAME] [-p PASSWORD]
                     [-wh [WEBHOOKS [WEBHOOKS ...]]]
 
 Args that start with '--' (eg. -a) can also be set in a config file
-(/home/scarept/PokeGo/PokemonGoPortoWorker/pogom/../config/config.ini or ).
+(../config/config.ini).
 The recognized syntax for setting (key, value) pairs is based on the INI and
 YAML formats (e.g. key=value or foo=TRUE). For full documentation of the
 differences from the standards please refer to the ConfigArgParse
@@ -243,10 +243,13 @@ ifconfig
 ## Other Information
 
 1. Most effective input setups for finding pokemon:
+
 For one account:
+
 *"C:\Python27\python.exe" runserver.py -a ptc/google -u UserName -p Password -l "LOCATION" -st 6 -H 0.0.0.0 -L en -sd 10 -ld 1
 
 For many accounts:
+
 *"C:\Python27\python.exe" runserver.py -a ptc/google -u UserName -u Username2 -u Username2 -p Password1 -p Password2 -p Password3 -l "LOCATION" -st 6 -H 0.0.0.0 -L en -sd 10 -ld 1
 
 --increase -sd from 10?
