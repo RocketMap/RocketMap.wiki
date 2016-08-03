@@ -63,6 +63,7 @@ First things first. Press `WindowsKey + PAUSE` on your keyboard and select *Adva
 That was the hard part. Now navigate to the PokemonGo-Map folder and *Git Bash Here*, like in Step 3. Now paste this command:
 
 `pip install -r requirements.txt`
+
 `npm install`
 
 ![Requirements](https://i.imgur.com/6p6uzHB.png)
