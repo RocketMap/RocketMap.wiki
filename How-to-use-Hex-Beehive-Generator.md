@@ -23,13 +23,13 @@ cd PokemonGo-Map/Tools/Hex-Beehive-Generator/
 Now generate coordinates with `location_generator.py`:
 
 ```
-python location_generator.py -st stepsize -lp ringsize -lat yourstartinglathere -lon yourstartinglonghere  
+python location_generator.py -st stepsize -lp ringsize -lat yourstartinglathere -lon yourstartinglonghere -v
 ```
 
 For example:
 
 ```
-python location_generator.py -st 5 -lp 4 -lat 39.949157 -lon -75.165297  
+python location_generator.py -st 5 -lp 4 -lat 39.949157 -lon -75.165297 -v
 ```
 
 Now the terminal will output a list of coordinates. Copy this entire list of coordinates, and then head over to your saved copy of the Google Sheets page we made earlier.  
