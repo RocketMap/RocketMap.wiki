@@ -284,6 +284,7 @@ For many accounts:
 
 --increase -sd from 10?
 --Help?  Maybe there should be a discussion?  
+--Not really a discussion. The scan delay is ten seconds as determined by Niantic on August 3rd. Doing more will result in missed pokemon.
 
 ## Project refactor
 As of 2016-07-20, support for the first implementation 'example.py' was dropped.<br/>
