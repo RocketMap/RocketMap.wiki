@@ -28,6 +28,7 @@
 
 [Apache2 Reverse Proxy](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Apache2-Reverse-Proxy)
 
+[Distributed Scanning via SSH Tunneling](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Creating-a-Network-of-Map-Searchers-(MySQL,-SSH-Tunnel,-Linux-Debian))
 
 **Cloud Deployment**
 
@@ -36,8 +37,6 @@
 [DigitalOcean Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/DigitalOcean-Deployment)
 
 [Amazon ECS Deployment](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Running-on-Amazon-ECS)
-
-[Distributing Scanning Workload Across Servers via SSH Tunneling](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Creating-a-Network-of-Map-Searchers-(MySQL,-SSH-Tunnel,-Linux-Debian))
 
 **Troubleshooting**
 
