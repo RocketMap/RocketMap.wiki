@@ -89,7 +89,7 @@ Download Python 2 (latest 2.7.12) [here](https://www.python.org/ftp/python/2.7.1
 
 Then download [pip](https://bootstrap.pypa.io/get-pip.py) (right click that link and choose "Save Link As"), and double click the file you downloaded, assuming you installed Python correctly.
 
-Download NodeJS (latest 6.3.1) [here](https://nodejs.org/en/download/) and install.
+Download NodeJS (latest 6.3.1) [here](https://nodejs.org/en/download/current/) and install.
 
 Open a git bash on your PokemonGo-Map folder with mouse's right click -> `Git Bash Here`
 
