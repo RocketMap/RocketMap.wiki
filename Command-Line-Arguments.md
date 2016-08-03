@@ -26,7 +26,7 @@ usage: runserver.py [-h] [-a AUTH_SERVICE] [-u USERNAME] [-p PASSWORD]
 ### Location
 `-l LOCATION` - Location, can be an address or coordinates.  
 `-c` - Coordinates transformer for China.  
-`-fl` - Toggles the search bar, uses a 'fixed' location.  
+`-fl` - Toggles off the ability to move the location marker to a fixed position.
 `-k` GMAPS_KEY - Google Maps Javascript API Key.  
 
 ### Server
