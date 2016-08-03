@@ -244,6 +244,14 @@ ifconfig
   
 ## Other Information
 
+1. Most effective input setups for finding pokemon:
+
+*"C:\Python27\python.exe" runserver.py -a ptc/google -u UserName -p Password -l "LOCATION" -st 6 -H 0.0.0.0 -L en -t 2 -sd 5 -ld 1 -td 5 
+
+--increase -sd from 5?
+--decrease -td from 5?
+--Help?  Maybe there should be a discussion?  
+
 ## Project refactor
 As of 2016-07-20, support for the first implementation 'example.py' was dropped.<br/>
 Please use the refactored version present in the branch `develop`. <br/>
