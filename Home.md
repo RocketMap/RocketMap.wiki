@@ -26,6 +26,7 @@ sudo apt-get install python python-pip python-dev nodejs nodejs-legacy npm
 apt install git nodejs npm python-pip nodejs-legacy python-dev
 git clone -b develop https://github.com/AHAAAAAAA/PokemonGo-Map.git
 cd PokemonGo-Map/
+pip install --upgrade pip
 pip install -r requirements.txt
 npm install
 npm install -g grunt-cli
