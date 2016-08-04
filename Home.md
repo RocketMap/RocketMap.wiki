@@ -1,5 +1,5 @@
 # Welcome to the Pokemon Go Map wiki
-
+![Please don't submit bug reports about Pokémon not showing up, it's a known issue.](http://i.imgur.com/YsZLoKi.png)
 Pokemon Go Map is aiming to bring a live visualization map of nearby Pokémon, Pokéstops and gyms in a form of a web-app as well as native phone applications.
 
 Video Setup: 
