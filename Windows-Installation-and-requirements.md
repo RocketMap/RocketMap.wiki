@@ -9,6 +9,7 @@ Version 2.7 is what we usually test against. You can use 3.x but no support will
 - [ ] [git for windows](https://git-for-windows.github.io/)
 - [ ] [Python 2.7.1.2](https://www.python.org/downloads/release/python-2712/)
 - [ ] [NodeJS](https://nodejs.org/en/)
+
 ---
 
 #### Known Issues
@@ -16,6 +17,7 @@ Version 2.7 is what we usually test against. You can use 3.x but no support will
 - If you are having Issues with Step 7 and did not install Python on your C: drive, try uninstalling and reinstalling Python on C: before opening an issue (thanks @[RicarFox](https://github.com/RicarFox/)).
 
 - If you are having issues with installing the Python dependencies in Step 7, you may need the [Python Visual C++ Compiler](https://www.microsoft.com/en-us/download/details.aspx?id=44266)
+
 ---
 
 ### Step 1: Install Git for Windows
