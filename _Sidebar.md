@@ -16,6 +16,8 @@
 
 [Docker (Multi-platform)](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Docker)
 
+[Linux (Debian)](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Debian-8-Jessie-VPS-VM-Home-Installation-with-NGINX---Let's-Encrypt-SSL-Cert-(develop-branch))
+
 **Tutorials**
 
 [Google Maps API Key](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API-Key)
