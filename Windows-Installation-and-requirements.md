@@ -8,13 +8,14 @@ Version 2.7 is what we usually test against. You can use 3.x but no support will
 #### Prerequisites for this guide
 - [ ] [git for windows](https://git-for-windows.github.io/)
 - [ ] [Python 2.7.1.2](https://www.python.org/downloads/release/python-2712/)
-
+- [ ] [NodeJS](https://nodejs.org/en/)
 ---
 
 #### Known Issues
 
-- If you are having Issues with Step 6 and did not install Python on your C: drive, try uninstalling and reinstalling Python on C: before opening an issue (thanks @[RicarFox](https://github.com/RicarFox/)).
+- If you are having Issues with Step 7 and did not install Python on your C: drive, try uninstalling and reinstalling Python on C: before opening an issue (thanks @[RicarFox](https://github.com/RicarFox/)).
 
+- If you are having issues with installing the Python dependencies in Step 7, you may need the [Python Visual C++ Compiler](https://www.microsoft.com/en-us/download/details.aspx?id=44266)
 ---
 
 ### Step 1: Install Git for Windows
@@ -30,7 +31,9 @@ Download Python 2.7.1.2 either as the 64bit or the 32bit version from the link a
 
 ![Python](https://i.imgur.com/BagNkfw.png)
 
-### Step 3: Clone PokemonGo-Map
+### Step 3: Install [NodeJS](https://nodejs.org/en/)
+
+### Step 4: Clone PokemonGo-Map
 
 Navigate to the folder you want to download PokemonGo-Map to. For this guide we'll be using the Downloads folder. Rightclick inside the folder and select *Git Bash Here* from the context menu.
 
@@ -44,13 +47,13 @@ You can copy the following command and paste it with a rightclick into the shell
 
 Now we have all PokemonGo-Map files inside our Downloads folder.
 
-### Step 4: Get your own Google Maps API Key
+### Step 5: Get your own Google Maps API Key
 
 Go to [this page](https://console.developers.google.com/flows/enableapi?apiid=maps_backend,geocoding_backend,directions_backend,distance_matrix_backend,elevation_backend,places_backend&keyType=CLIENT_SIDE&reusekey=true) to get your own Google Maps API Key. 
 
 Open the *config.ini* file inside the *PokemonGo-Map\config* folder. You can edit that file with Windows' built in text editor. Now put the key on the `gmaps-key:` line and remove the `#` from the start of that line.
 
-### Step 5: Fix Python Path
+### Step 6: Fix Python Path
 
 > This step is not needed on every system, but it's probably good to check if everything is set up correctly.
 
@@ -58,7 +61,7 @@ First things first. Press `WindowsKey + PAUSE` on your keyboard and select *Adva
 
 ![Variable issue](http://i.imgur.com/2LeOviQ.png)  
 
-### Step 6: Setup PokemonGo-Map
+### Step 7: Setup PokemonGo-Map
 
 That was the hard part. Now navigate to the PokemonGo-Map folder and *Git Bash Here*, like in Step 3. Now paste this command:
 
@@ -68,7 +71,7 @@ That was the hard part. Now navigate to the PokemonGo-Map folder and *Git Bash H
 
 ![Requirements](https://i.imgur.com/6p6uzHB.png)
 
-### Step 7: Start PokemonGo-Map
+### Step 8: Start PokemonGo-Map
 
 Now we are ready to start the map.
 
