@@ -4,7 +4,7 @@ Pokemon Go Map is aiming to bring a live visualization map of nearby Pokémon, P
 Video Setup: 
 * [Video Walkthrough](https://www.youtube.com/watch?v=RJKAulPCkRI)  
 * [German Amazon EC2 Tutorial](https://www.youtube.com/watch?v=FxcVGrszl3I)  
-* [Quick and Simple DigitalOcean Installer](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/DigitalOcean-Deployment)
+* [Quick and Simple DigitalOcean Installer](https://github.com/PokemonGoMap/PokemonGo-Map/wiki/DigitalOcean-Deployment)
 
 # Basic Installation
 
@@ -23,7 +23,7 @@ sudo apt-get install git python python-pip python-dev nodejs nodejs-legacy npm
 ### How to get it up & running (grunt included) on a fresh Ubuntu 16.04 VPS/VM. root is implied.
 ```
 apt install git nodejs npm python-pip nodejs-legacy python-dev
-git clone -b develop https://github.com/AHAAAAAAA/PokemonGo-Map.git
+git clone -b develop https://github.com/PokemonGoMap/PokemonGo-Map.git
 cd PokemonGo-Map/
 pip install --upgrade pip
 pip install -r requirements.txt
@@ -210,8 +210,8 @@ It's also possible to use a Google account, in case of both services you can log
 
 Then, download one of the following branches below:
 
-- [Download master](https://github.com/AHAAAAAAA/PokemonGo-Map/archive/master.zip) (Stable builds)
-- [Download dev branch](https://github.com/AHAAAAAAA/PokemonGo-Map/archive/develop.zip) (Active development)
+- [Download master](https://github.com/PokemonGoMap/PokemonGo-Map/archive/master.zip) (Stable builds)
+- [Download dev branch](https://github.com/PokemonGoMap/PokemonGo-Map/archive/develop.zip) (Active development)
 
 The dev branch will have latest features from the development team, however it may be unstable at some times.
 
@@ -237,7 +237,7 @@ npm install
 
 ## Google Maps API key
 
-You will need to generate your own Google Maps API key and place it in your program directory to use this program. Here's a [wiki entry](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki/Google-Maps-API-Key) on how to do this part.
+You will need to generate your own Google Maps API key and place it in your program directory to use this program. Here's a [wiki entry](https://github.com/PokemonGoMap/PokemonGo-Map/wiki/Google-Maps-API-Key) on how to do this part.
 
 ## Running
 
