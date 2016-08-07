@@ -287,6 +287,24 @@ For many accounts:
 --Help?  Maybe there should be a discussion?  
 --Not really a discussion. The scan delay is ten seconds as determined by Niantic on August 3rd. Doing more will result in missed pokemon.
 
+## Error Codes
+
+**Error 2 - Seen when installing requirements.txt**
+
+Git is not installed on your system.
+
+_Unix_
+
+`apt-get install git`
+
+**Error 193 - Seen when launching runserver.py**
+
+You are attempting to run the server on a 32-bit machine. You will need to download the corrected files for a 32-bit machine.
+
+## Map Parsing Failed Response
+
+Pokemon Go accounts now require you to log into the game.
+
 ## Project refactor
 As of 2016-07-20, support for the first implementation 'example.py' was dropped.<br/>
 Please use the refactored version present in the branch `develop`. <br/>
