@@ -10,14 +10,14 @@ Video Setup:
 
 ## Prerequisites
 
-Installation will require Python 2.7 and Pip. If you already have these you can skip to [installation](#install-dependencies). Python 3 is not supported at all.
+Installation will require git, Python 2.7 and Pip. If you already have these you can skip to [installation](#install-dependencies). Python 3 is not supported at all.
 
 ### Ubuntu or Debian
 
 You can install the required packages on Ubuntu by running the following command:
 
 ```
-sudo apt-get install python python-pip python-dev nodejs nodejs-legacy npm
+sudo apt-get install git python python-pip python-dev nodejs nodejs-legacy npm
 ```
 
 ### How to get it up & running (grunt included) on a fresh Ubuntu 16.04 VPS/VM. root is implied.
