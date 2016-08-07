@@ -98,7 +98,7 @@ Launch
 
 ```
 pip install -r requirements.txt
-npm install -g grunt
+npm install grunt
 npm install -g grunt-cli
 ```
 
