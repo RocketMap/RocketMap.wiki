@@ -62,7 +62,7 @@ sudo pacman -S python2 python2-pip nodejs npm
 ```
 
 
-### OS X (instructions with image [here](https://jonaharagon.github.io/PoGoMapWiki/#!Macintosh-Installation-and-requirements.md))
+### OS X 
 
 OS X comes with some outdated Python packages (these instructions were tested on OS X El Capitan). 
 
