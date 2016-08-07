@@ -11,7 +11,7 @@ Video Setup:
 ## Prerequisites
 
 Installation will require git, Python 2.7 and Pip. If you already have these you can skip to [installation](#install-dependencies). Python 3 is not supported at all.
-
+---
 ### Ubuntu or Debian
 
 You can install the required packages on Ubuntu by running the following command:
@@ -32,6 +32,7 @@ npm install -g grunt-cli
 npm install node-sass
 grunt build
 ```
+---
 ### Red Hat or CentOs or Fedora
 
 You can install the required packages on Red Hat by running the following command:
@@ -44,7 +45,7 @@ yum install epel-release
 ```
 yum install python python-pip nodejs npm python-devel
 ```
-
+---
 ### openSUSE
 
 You can install the required packages on openSUSE by running the following command:
@@ -52,7 +53,7 @@ You can install the required packages on openSUSE by running the following comma
 ```
 sudo zypper in python python-pip nodejs npm python-devel python-wsgiref
 ```
-
+---
 ### Arch
 
 You can install the required packages on Arch Linux by running the following command
@@ -61,7 +62,7 @@ You can install the required packages on Arch Linux by running the following com
 sudo pacman -S python2 python2-pip nodejs npm
 ```
 
-
+---
 ### OS X 
 
 OS X comes with some outdated Python packages (these instructions were tested on OS X El Capitan). 
@@ -80,10 +81,7 @@ npm install -g grunt-cli
 npm install grunt
 npm install
 ```
-
-
-
-
+---
 ### Windows
 
 Download Git for Windows [here](https://git-scm.com/download/win) and install it.
@@ -127,6 +125,7 @@ You are ready!
 
 :information_source: There is a one-click setup for Windows. After you've installed Python, go into the `Easy Setup` folder and run `setup.bat`. This should install `pip` and the dependencies for you, and put your Google API key into the right place.
 
+---
 ## Installation Complete
 
 Once installed, opening a terminal (cmd.exe prompt) and typing in `python ./runserver.py --help` should net you this output:
@@ -210,18 +209,18 @@ optional arguments:
   -wh [WEBHOOKS [WEBHOOKS ...]], --webhook [WEBHOOKS [WEBHOOKS ...]]
                         Define URL(s) to POST webhook information to
 ```
-
+---
 ## Credentials and Downloading
 
 It is advised to create a separate [Pokemon Club account (on their official website)](https://club.pokemon.com/us/pokemon-trainer-club/sign-up/) to be used by the program to search for Pokemon. It's ill-advised to use the same account as that you use for the app. If the page is unavailable refresh the page every 5-10 minutes and it should allow signups eventually.
 **Newly created accounts must complete the in-game tutorial before they can scan.**
 
 *:information_source: On openSUSE and possibly other Linux distributions you may have to run 'pip2' instead of 'pip' as 'pip' might run the incompatible Python 3 version of pip.*
-
+---
 ## Google Maps API key
 
 You will need to generate your own Google Maps API key and place it in your program directory to use this program. Here's a [wiki entry](https://github.com/PokemonGoMap/PokemonGo-Map/wiki/Google-Maps-API-Key) on how to do this part.
-
+---
 ## Running
 
 To start the server, run the following command:
