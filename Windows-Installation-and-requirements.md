@@ -74,7 +74,7 @@ In order for the map to load on the develop branch, there are some additions req
 
 1. Install node.js. That will install the npm command.
 -[Node.js 6.3.1] (https://nodejs.org/dist/v6.3.1/node-v6.3.1-x64.msi)
-2. Open an admin command prompt and type `npm install -g grunt-cli` . This installs Grunt's command line interface (CLI) globally.
+2. Open an admin command prompt and type `npm install -g babel-cli grunt-cli` . This installs Grunt's & Babel command line interface (CLI) globally.
 3. Once grunt is installed, run it by typing `npm install` (from the PokemonGo-Map folder). This will automatically run the grunt build command.
 
 
