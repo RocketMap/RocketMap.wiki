@@ -1,3 +1,5 @@
+# PENDING UPDATE FOR NEW FILES IN CONTRIB/SUPERVISORD. 
+
 # Assuming:
 
 * You are running on Linux
