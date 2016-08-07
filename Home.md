@@ -98,8 +98,9 @@ Launch
 
 ```
 pip install -r requirements.txt
-npm install grunt
 npm install -g grunt-cli
+npm install grunt
+
 ```
 
 (OPTIONAL) For more security fix, upgrade some packages with
