@@ -10,7 +10,7 @@ This project supports deploying a new app to Heroku using the "Deploy to Heroku"
 
 To manually deploy this app to Heroku, perform the following steps:
 1. Get a local copy of the project
-`git clone https://github.com/AHAAAAAAA/PokemonGo-Map.git`
+`git clone https://github.com/PokemonGoMap/PokemonGo-Map.git`
 
 2. Create a Heroku app for the project
 `heroku create insertyourappname`
