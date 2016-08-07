@@ -15,7 +15,7 @@ Check the "User Data" box lower on the page and enter the following:
 
 apt-get -y update
 apt-get -y install git nodejs npm python-pip nodejs-legacy python-dev
-git clone -b develop https://github.com/AHAAAAAAA/PokemonGo-Map.git
+git clone -b develop https://github.com/PokemonGoMap/PokemonGo-Map.git
 cd PokemonGo-Map/
 pip install -r requirements.txt
 npm install
