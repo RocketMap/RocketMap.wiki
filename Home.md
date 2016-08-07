@@ -82,7 +82,7 @@ To install node and npm, download and install the installer from https://nodejs.
 
 ### Windows (instructions with image [here](https://jonaharagon.github.io/PoGoMapWiki/#!Windows-Installation-and-requirements.md))
 
-Download Git for Windows [here](https://git-for-windows.github.io/) and install it.
+Download Git for Windows [here](https://git-scm.com/download/win) and install it.
 
 Download Microsoft Visual C++ Compiler for Python 2.7 [here](https://www.microsoft.com/en-us/download/details.aspx?id=44266) **You will get egg errors if you fail to install this package**
 
