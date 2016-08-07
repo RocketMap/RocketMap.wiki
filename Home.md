@@ -67,7 +67,7 @@ sudo pacman -S python2 python2-pip nodejs npm
 OS X comes with some outdated Python packages (these instructions were tested on OS X El Capitan). 
 
 You will need to install `pip` and then upgrade a few python packages. 
-
+You also need to install node.js and npm, from [here] (https://nodejs.org/en/download/)
 Instructions (run everything, each on its own line):
 
 ```
@@ -76,9 +76,13 @@ sudo python ./get-pip.py
 sudo -H easy_install --upgrade six
 sudo -H easy_install --upgrade setuptools
 sudo -H pip install -r requirements.txt
+npm install -g grunt-cli
+npm install grunt
+npm install
 ```
 
-To install node and npm, download and install the installer from https://nodejs.org/en/download/.
+
+
 
 ### Windows (instructions with image [here](https://jonaharagon.github.io/PoGoMapWiki/#!Windows-Installation-and-requirements.md))
 
