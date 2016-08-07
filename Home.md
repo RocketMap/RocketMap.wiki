@@ -206,33 +206,8 @@ optional arguments:
 ## Credentials and Downloading
 
 It is advised to create a separate [Pokemon Club account (on their official website)](https://club.pokemon.com/us/pokemon-trainer-club/sign-up/) to be used by the program to search for Pokemon. It's ill-advised to use the same account as that you use for the app. If the page is unavailable refresh the page every 5-10 minutes and it should allow signups eventually.
-It's also possible to use a Google account, in case of both services you can login without ever connecting to the actual game. 
+**Newly created accounts must complete the in-game tutorial before they can scan.**
 
-Then, download one of the following branches below:
-
-- [Download master](https://github.com/PokemonGoMap/PokemonGo-Map/archive/master.zip) (Stable builds)
-- [Download dev branch](https://github.com/PokemonGoMap/PokemonGo-Map/archive/develop.zip) (Active development)
-
-The dev branch will have latest features from the development team, however it may be unstable at some times.
-
-Extract this zip file to any location.
-
-## Install Dependencies
-
-Now, open a Terminal/Command Line (`Win`+`R` and `cmd` on Windows) and `cd` to the folder you extracted the zip file to.
-
-```
-cd some/directory/
-```
-
-In Windows you can also right click within the folder and select "Open Command Window Here."
-
-Then enter the following:
-
-```
-pip install -r requirements.txt
-npm install
-```
 *:information_source: On openSUSE and possibly other Linux distributions you may have to run 'pip2' instead of 'pip' as 'pip' might run the incompatible Python 3 version of pip.*
 
 ## Google Maps API key
