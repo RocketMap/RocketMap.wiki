@@ -30,6 +30,8 @@
 
 [Apache2 Reverse Proxy](https://github.com/PokemonGoMap/PokemonGo-Map/wiki/Apache2-Reverse-Proxy)
 
+[Supervisord on Linux](https://github.com/PokemonGoMap/PokemonGo-Map/wiki/Supervisord-on-Linux)
+
 [Distributed Scanning via SSH Tunneling](https://github.com/PokemonGoMap/PokemonGo-Map/wiki/Creating-a-Network-of-Map-Searchers-(MySQL,-SSH-Tunnel,-Linux-Debian))
 
 **Cloud Deployment**
