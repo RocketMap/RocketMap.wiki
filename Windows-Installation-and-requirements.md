@@ -41,7 +41,7 @@ Navigate to the folder you want to download PokemonGo-Map to. For this guide we'
 
 You can copy the following command and paste it with a rightclick into the shell window that has opened:
 
-`git clone https://github.com/AHAAAAAAA/PokemonGo-Map.git`
+`git clone https://github.com/PokemonGoMap/PokemonGo-Map.git`
 
 ![Clone](https://i.imgur.com/5xUhQOM.png)
 
