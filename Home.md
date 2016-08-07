@@ -22,7 +22,7 @@ sudo apt-get install git python python-pip python-dev nodejs nodejs-legacy npm
 
 ### How to get it up & running (grunt included) on a fresh Ubuntu 16.04 VPS/VM. root is implied.
 ```
-apt install git nodejs npm python-pip nodejs-legacy python-dev
+apt-get install git nodejs npm python-pip nodejs-legacy python-dev
 git clone -b develop https://github.com/PokemonGoMap/PokemonGo-Map.git
 cd PokemonGo-Map/
 pip install --upgrade pip
