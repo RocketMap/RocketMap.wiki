@@ -84,17 +84,20 @@ npm install
 
 
 
-### Windows (instructions with image [here](https://jonaharagon.github.io/PoGoMapWiki/#!Windows-Installation-and-requirements.md))
+### Windows
 
 Download Git for Windows [here](https://git-scm.com/download/win) and install it.
+To verify, run `git --version` from a command prompt
 
 Download Microsoft Visual C++ Compiler for Python 2.7 [here](https://www.microsoft.com/en-us/download/details.aspx?id=44266) **You will get egg errors if you fail to install this package**
 
 Download Python 2 (latest 2.7.12) [here](https://www.python.org/ftp/python/2.7.12/python-2.7.12.amd64.msi) and install it. **When installing check that the python location gets appended to the PATH enviroment variable!**
+To verify, run `python --version`
 
-Then download [pip](https://bootstrap.pypa.io/get-pip.py) (right click that link and choose "Save Link As"), and double click the file you downloaded, assuming you installed Python correctly.
+Then download [pip](https://bootstrap.pypa.io/get-pip.py) (right click that link and choose "Save Link As"), and double click the file you downloaded.
 
 Download NodeJS (latest 6.3.1) [here](https://nodejs.org/en/download/current) and install.
+To verify, run `npm --version`
 
 Open a git bash on your PokemonGo-Map folder with mouse's right click -> `Git Bash Here`
 
