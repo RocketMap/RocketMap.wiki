@@ -1,6 +1,6 @@
 **Wiki contents**
 
-[Home](https://github.com/AHAAAAAAA/PokemonGo-Map/wiki)<br/>
+[Home](https://github.com/PokemonGoMap/PokemonGo-Map/wiki)<br/>
 
 [Command-Line Arguments](https://github.com/PokemonGoMap/PokemonGo-Map/wiki/Command-Line-Arguments)
 
