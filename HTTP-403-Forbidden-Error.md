@@ -10,3 +10,4 @@ _**Also, if your provider is blocked please add it to the list below.**_
 * Azure
 * Vultr
 * Openshift
+* ip-projects
