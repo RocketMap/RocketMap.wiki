@@ -43,14 +43,14 @@ usage: runserver.py [-h] [-a AUTH_SERVICE] [-u USERNAME] [-p PASSWORD]
 `-nk` - Disables PokeStops from the map (including parsing them into db).  
 
 ### Database
-`-D DB`  - Change the name of the database file, default is `pogom.db`.
+`-D DB`  - Change the name of the database file, default is `pogom.db`.  
 `--db-type` - Database type, if you want to put data in Mysql database  
-`--db-name` - Name of the database to be used
-`--db-user` - Username for the database
-`--db-pass` - Password for the database
-`--db-host` - IP or hostname for the database
-`--db-port` - Port for the database, default is 3306
-`--db-max_connections` - Max connections for the database
+`--db-name` - Name of the database to be used  
+`--db-user` - Username for the database  
+`--db-pass` - Password for the database  
+`--db-host` - IP or hostname for the database  
+`--db-port` - Port for the database, default is 3306  
+`--db-max_connections` - Max connections for the database  
 `-cd` - Empties the existing database.   
 
 ### Other
