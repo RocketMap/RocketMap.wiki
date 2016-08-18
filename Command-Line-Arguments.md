@@ -1,27 +1,31 @@
-General Usage: 
+General Usage:
 
-```
+-----------
+
 usage: runserver.py [-h] [-a AUTH_SERVICE] [-u USERNAME] [-p PASSWORD]
                     [-l LOCATION] [-st STEP_LIMIT] [-sd SCAN_DELAY]
                     [-ld LOGIN_DELAY] [-lr LOGIN_RETRIES] [-sr SCAN_RETRIES]
                     [-dc] [-H HOST] [-P PORT] [-L LOCALE] [-c] [-d] [-m] [-ns]
-                    [-os] [-nsc] [-fl] -k GMAPS_KEY [-C] [-D DB] [-cd] [-np]
-                    [-ng] [-nk] [-pd PURGE_DATA] [-px PROXY]
-                    [--db-type DB_TYPE] [--db-name DB_NAME]
-                    [--db-user DB_USER] [--db-pass DB_PASS]
-                    [--db-host DB_HOST] [--db-port DB_PORT]
+                    [-os] [-nsc] [-fl] -k GMAPS_KEY [--spawnpoints-only] [-C]
+                    [-D DB] [-cd] [-np] [-ng] [-nk]
+                    [-ss [SPAWNPOINT_SCANNING]] [--dump-spawnpoints]
+                    [-pd PURGE_DATA] [-px PROXY] [--db-type DB_TYPE]
+                    [--db-name DB_NAME] [--db-user DB_USER]
+                    [--db-pass DB_PASS] [--db-host DB_HOST]
+                    [--db-port DB_PORT]
                     [--db-max_connections DB_MAX_CONNECTIONS]
-                    [-wh [WEBHOOKS [WEBHOOKS ...]]]
+                    [-wh [WEBHOOKS [WEBHOOKS ...]]] [--webhook-updates-only]
                     [--ssl-certificate SSL_CERTIFICATE]
                     [--ssl-privatekey SSL_PRIVATEKEY]
 
 Args that start with '--' (eg. -a) can also be set in a config file
-(/home/pokemongo/PokemonGo-Map/pogom/../config/config.ini or ). The recognized
-syntax for setting (key, value) pairs is based on the INI and YAML formats
-(e.g. key=value or foo=TRUE). For full documentation of the differences from
-the standards please refer to the ConfigArgParse documentation. If an arg is
-specified in more than one place, then commandline values override config file
-values which override defaults.
+(C:\Users\rapte\Downloads\pokemon go map\PokemonGo-
+Map\pogom\../config/config.ini or ). The recognized syntax for setting (key,
+value) pairs is based on the INI and YAML formats (e.g. key=value or
+foo=TRUE). For full documentation of the differences from the standards please
+refer to the ConfigArgParse documentation. If an arg is specified in more than
+one place, then commandline values override config file values which override
+defaults.
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -66,6 +70,7 @@ optional arguments:
                         Hides the search bar for use in shared maps.
   -k GMAPS_KEY, --gmaps-key GMAPS_KEY
                         Google Maps Javascript API Key
+  --spawnpoints-only    Only scan locations with spawnpoints in them.
   -C, --cors            Enable CORS on web server
   -D DB, --db DB        Database filename
   -cd, --clear-db       Deletes the existing database before starting the
@@ -76,6 +81,10 @@ optional arguments:
                         into local db)
   -nk, --no-pokestops   Disables PokeStops from the map (including parsing
                         them into local db)
+  -ss [SPAWNPOINT_SCANNING], --spawnpoint-scanning [SPAWNPOINT_SCANNING]
+                        Use spawnpoint scanning (instead of hex grid)
+  --dump-spawnpoints    dump the spawnpoints from the db to json (only for use
+                        with -ss)
   -pd PURGE_DATA, --purge-data PURGE_DATA
                         Clear pokemon from database this many hours after they
                         disappear (0 to disable)
@@ -91,6 +100,8 @@ optional arguments:
                         Max connections (per thread) for the database
   -wh [WEBHOOKS [WEBHOOKS ...]], --webhook [WEBHOOKS [WEBHOOKS ...]]
                         Define URL(s) to POST webhook information to
+  --webhook-updates-only
+                        Only send updates (pok├⌐mon & lured pok├⌐stops)
   --ssl-certificate SSL_CERTIFICATE
                         Path to SSL certificate file
   --ssl-privatekey SSL_PRIVATEKEY
