@@ -101,7 +101,7 @@ optional arguments:
   -wh [WEBHOOKS [WEBHOOKS ...]], --webhook [WEBHOOKS [WEBHOOKS ...]]
                         Define URL(s) to POST webhook information to
   --webhook-updates-only
-                        Only send updates (pok├⌐mon & lured pok├⌐stops)
+                        Only send updates (pokemon & lured pokestops)
   --ssl-certificate SSL_CERTIFICATE
                         Path to SSL certificate file
   --ssl-privatekey SSL_PRIVATEKEY
