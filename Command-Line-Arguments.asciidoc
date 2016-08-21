@@ -102,7 +102,8 @@ optional arguments:
                         Number of db threads; increase if the db queue falls
                         behind (Default: 1)
   -wh [WEBHOOKS [WEBHOOKS ...]], --webhook [WEBHOOKS [WEBHOOKS ...]]
-                        Define URL(s) to POST webhook information to (e.g. http://127.0.0.1:4000)
+                        Define URL(s) to POST webhook information to
+                        (e.g. http://127.0.0.1:4000)
   --webhook-updates-only
                         Only send updates (pokemon & lured pokestops)
   --wh-threads WH_THREADS
