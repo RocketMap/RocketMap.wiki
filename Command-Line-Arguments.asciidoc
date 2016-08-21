@@ -5,27 +5,27 @@ General Usage:
 usage: runserver.py [-h] [-a AUTH_SERVICE] [-u USERNAME] [-p PASSWORD]
                     [-l LOCATION] [-st STEP_LIMIT] [-sd SCAN_DELAY]
                     [-ld LOGIN_DELAY] [-lr LOGIN_RETRIES] [-sr SCAN_RETRIES]
-                    [-dc] [-H HOST] [-P PORT] [-L LOCALE] [-c] [-d] [-m] [-ns]
-                    [-os] [-nsc] [-fl] -k GMAPS_KEY [--spawnpoints-only] [-C]
-                    [-D DB] [-cd] [-np] [-ng] [-nk]
+                    [-dc] [-H HOST] [-P PORT] [-L LOCALE] [-c] [-d] [-m MOCK]
+                    [-ns] [-os] [-nsc] [-fl] -k GMAPS_KEY [--spawnpoints-only]
+                    [-C] [-D DB] [-cd] [-np] [-ng] [-nk]
                     [-ss [SPAWNPOINT_SCANNING]] [--dump-spawnpoints]
                     [-pd PURGE_DATA] [-px PROXY] [--db-type DB_TYPE]
                     [--db-name DB_NAME] [--db-user DB_USER]
                     [--db-pass DB_PASS] [--db-host DB_HOST]
                     [--db-port DB_PORT]
                     [--db-max_connections DB_MAX_CONNECTIONS]
-                    [-wh [WEBHOOKS [WEBHOOKS ...]]] [--webhook-updates-only]
+                    [--db-threads DB_THREADS] [-wh [WEBHOOKS [WEBHOOKS ...]]]
+                    [--webhook-updates-only] [--wh-threads WH_THREADS]
                     [--ssl-certificate SSL_CERTIFICATE]
-                    [--ssl-privatekey SSL_PRIVATEKEY]
+                    [--ssl-privatekey SSL_PRIVATEKEY] [-ps]
 
-Args that start with '--' (eg. -a) can also be set in a config file
-(C:\Users\rapte\Downloads\pokemon go map\PokemonGo-
-Map\pogom\../config/config.ini or ). The recognized syntax for setting (key,
-value) pairs is based on the INI and YAML formats (e.g. key=value or
-foo=TRUE). For full documentation of the differences from the standards please
-refer to the ConfigArgParse documentation. If an arg is specified in more than
-one place, then commandline values override config file values which override
-defaults.
+Args that start with '--' (eg. -a) can also be set in a config file (/home/dev
+/PokemonGo-Map/pogom/../config/config.ini or ). The recognized syntax for
+setting (key, value) pairs is based on the INI and YAML formats (e.g.
+key=value or foo=TRUE). For full documentation of the differences from the
+standards please refer to the ConfigArgParse documentation. If an arg is
+specified in more than one place, then commandline values override config file
+values which override defaults.
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -51,15 +51,15 @@ optional arguments:
                         Number of retries for a given scan cell
   -dc, --display-in-console
                         Display Found Pokemon in Console
-  -H HOST, --host HOST  Set web server listening host
-  -P PORT, --port PORT  Set web server listening port
+  -H HOST, --host HOST  Set web server listening host (Default: 127.0.0.1)
+  -P PORT, --port PORT  Set web server listening port (Default: 5000)
   -L LOCALE, --locale LOCALE
                         Locale for Pokemon names (default: en, check
                         static/dist/locales for more)
   -c, --china           Coordinates transformer for China
   -d, --debug           Debug Mode
-  -m, --mock            Mock mode. Starts the web server but not the
-                        background thread.
+  -m MOCK, --mock MOCK  Mock mode - point to a fpgo endpoint instead of using
+                        the real PogoApi, ec: http://127.0.0.1:9090
   -ns, --no-server      No-Server Mode. Starts the searcher but not the
                         Webserver.
   -os, --only-server    Server-Only Mode. Starts only the Webserver without
@@ -87,7 +87,7 @@ optional arguments:
                         with -ss)
   -pd PURGE_DATA, --purge-data PURGE_DATA
                         Clear pokemon from database this many hours after they
-                        disappear (0 to disable)
+                        disappear (Default: 0)
   -px PROXY, --proxy PROXY
                         Proxy url (e.g. socks5://127.0.0.1:9050)
   --db-type DB_TYPE     Type of database to be used (default: sqlite)
@@ -95,14 +95,22 @@ optional arguments:
   --db-user DB_USER     Username for the database
   --db-pass DB_PASS     Password for the database
   --db-host DB_HOST     IP or hostname for the database
-  --db-port DB_PORT     Port for the database
+  --db-port DB_PORT     Port for the database (Default: 3306)
   --db-max_connections DB_MAX_CONNECTIONS
-                        Max connections (per thread) for the database
+                        Max connections (per thread) for the database(Default: 1)
+  --db-threads DB_THREADS
+                        Number of db threads; increase if the db queue falls
+                        behind (Default: 1)
   -wh [WEBHOOKS [WEBHOOKS ...]], --webhook [WEBHOOKS [WEBHOOKS ...]]
-                        Define URL(s) to POST webhook information to
+                        Define URL(s) to POST webhook information to (e.g. http://127.0.0.1:4000)
   --webhook-updates-only
                         Only send updates (pokemon & lured pokestops)
+  --wh-threads WH_THREADS
+                        Number of webhook threads; increase if the webhook
+                        queue falls behind (Default: 1)
   --ssl-certificate SSL_CERTIFICATE
                         Path to SSL certificate file
   --ssl-privatekey SSL_PRIVATEKEY
                         Path to SSL private key file
+  -ps, --print-status   Show a status screen instead of log messages. Can
+                        switch between status and logs by pressing enter. (Default: false)
