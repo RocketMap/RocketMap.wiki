@@ -1,4 +1,4 @@
-As of [#2019](https://github.com/AHAAAAAAA/PokemonGo-Map/pull/2019), webhooks have been implemented into PokemonGo-Map. Using these webhooks are simple, and opens up a new realm of possibilities for over almost anything related to PokemonGo-Map.
+As of [#2019](https://github.com/AHAAAAAAA/PokemonGo-Map/pull/2019), webhooks have been implemented into RocketMap. Using these webhooks are simple, and opens up a new realm of possibilities for over almost anything related to RocketMap.
 
 ## How Do RocketMap Webhooks Work?
 
@@ -19,7 +19,7 @@ At the moment, only Pokemon Spawn webhooks are available. More webhooks should b
 
 ## Webhook Data
 
-The POST request made by PokemonGo-Map will contain the following data for each webhook type:
+The POST request made by RocketMap will contain the following data for each webhook type:
 
 ### `pokemon`
 
@@ -38,7 +38,7 @@ The POST request made by PokemonGo-Map will contain the following data for each 
 ```
 
 ## Configuring Webhooks
-Add `-wh http://my-webhook/location` argument when starting Pokemon Go Map (runserver.py) to define the location of your webhook. You can add multiple webhook locations to a single -wh argument to define multiple webhooks.
+Add `-wh http://my-webhook/location` argument when starting RocketMap (runserver.py) to define the location of your webhook. You can add multiple webhook locations to a single -wh argument to define multiple webhooks.
 
 ## Example Implementation in Node
 
@@ -65,7 +65,7 @@ app.post('/', function(req, res) {
 });
 ```
 
-To use this, PokemonGo-Map would be run with the following parameters:
+To use this, RocketMap would be run with the following parameters:
 
 ```
 python runserver.py -a ptc -u [username] -p [password] -l "Location or lat/lon" -st 15 -k [google maps api key] -wh http://localhost:9876
