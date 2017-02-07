@@ -1,1 +1,1 @@
-Go to [pgm.readthedocs.io](https://pgm.readthedocs.io/)
+Go to [rocketmap.readthedocs.io](https://rocketmap.readthedocs.io/)
