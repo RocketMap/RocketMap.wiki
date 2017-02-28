@@ -2,4 +2,4 @@
 
 # Documentation for the command line can be found [here](https://rocketmap.readthedocs.io/en/develop/extras/commandline.html)
 
-# Feature requests are handeld here: [http://vote.devkat.org] (http://vote.devkat.org)
+# Feature requests are handled here: [http://vote.devkat.org] (http://vote.devkat.org)
